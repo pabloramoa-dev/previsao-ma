@@ -1,0 +1,3793 @@
+meta:
+  version: 1
+  region: estado_ma
+  timezone: America/Fortaleza
+  source_note: 'Municípios e microrregiões: IBGE (API de localidades); as 13 regiões
+    do quadro agrupam as 21 microrregiões; coordenadas das sedes: kelvins/municipios-brasileiros
+    (MIT).'
+municipalities:
+  sao_luis:
+    name: São Luís
+    uf: MA
+  paco_do_lumiar:
+    name: Paço do Lumiar
+    uf: MA
+  raposa:
+    name: Raposa
+    uf: MA
+  sao_jose_de_ribamar:
+    name: São José de Ribamar
+    uf: MA
+  barreirinhas:
+    name: Barreirinhas
+    uf: MA
+  humberto_de_campos:
+    name: Humberto de Campos
+    uf: MA
+  paulino_neves:
+    name: Paulino Neves
+    uf: MA
+  primeira_cruz:
+    name: Primeira Cruz
+    uf: MA
+  santo_amaro_do_maranhao:
+    name: Santo Amaro do Maranhão
+    uf: MA
+  tutoia:
+    name: Tutóia
+    uf: MA
+  axixa:
+    name: Axixá
+    uf: MA
+  bacabeira:
+    name: Bacabeira
+    uf: MA
+  cachoeira_grande:
+    name: Cachoeira Grande
+    uf: MA
+  icatu:
+    name: Icatu
+    uf: MA
+  morros:
+    name: Morros
+    uf: MA
+  presidente_juscelino:
+    name: Presidente Juscelino
+    uf: MA
+  rosario:
+    name: Rosário
+    uf: MA
+  santa_rita:
+    name: Santa Rita
+    uf: MA
+  pinheiro:
+    name: Pinheiro
+    uf: MA
+  anajatuba:
+    name: Anajatuba
+    uf: MA
+  arari:
+    name: Arari
+    uf: MA
+  bela_vista_do_maranhao:
+    name: Bela Vista do Maranhão
+    uf: MA
+  cajari:
+    name: Cajari
+    uf: MA
+  conceicao_do_lago_acu:
+    name: Conceição do Lago-Açu
+    uf: MA
+  igarape_do_meio:
+    name: Igarapé do Meio
+    uf: MA
+  matinha:
+    name: Matinha
+    uf: MA
+  moncao:
+    name: Monção
+    uf: MA
+  olinda_nova_do_maranhao:
+    name: Olinda Nova do Maranhão
+    uf: MA
+  palmeirandia:
+    name: Palmeirândia
+    uf: MA
+  pedro_do_rosario:
+    name: Pedro do Rosário
+    uf: MA
+  penalva:
+    name: Penalva
+    uf: MA
+  peri_mirim:
+    name: Peri Mirim
+    uf: MA
+  presidente_sarney:
+    name: Presidente Sarney
+    uf: MA
+  santa_helena:
+    name: Santa Helena
+    uf: MA
+  sao_bento:
+    name: São Bento
+    uf: MA
+  sao_joao_batista:
+    name: São João Batista
+    uf: MA
+  sao_vicente_ferrer:
+    name: São Vicente Ferrer
+    uf: MA
+  viana:
+    name: Viana
+    uf: MA
+  vitoria_do_mearim:
+    name: Vitória do Mearim
+    uf: MA
+  cururupu:
+    name: Cururupu
+    uf: MA
+  alcantara:
+    name: Alcântara
+    uf: MA
+  apicum_acu:
+    name: Apicum-Açu
+    uf: MA
+  bacuri:
+    name: Bacuri
+    uf: MA
+  bacurituba:
+    name: Bacurituba
+    uf: MA
+  bequimao:
+    name: Bequimão
+    uf: MA
+  cajapio:
+    name: Cajapió
+    uf: MA
+  cedral:
+    name: Cedral
+    uf: MA
+  central_do_maranhao:
+    name: Central do Maranhão
+    uf: MA
+  guimaraes:
+    name: Guimarães
+    uf: MA
+  mirinzal:
+    name: Mirinzal
+    uf: MA
+  porto_rico_do_maranhao:
+    name: Porto Rico do Maranhão
+    uf: MA
+  serrano_do_maranhao:
+    name: Serrano do Maranhão
+    uf: MA
+  turiacu:
+    name: Turiaçu
+    uf: MA
+  amapa_do_maranhao:
+    name: Amapá do Maranhão
+    uf: MA
+  boa_vista_do_gurupi:
+    name: Boa Vista do Gurupi
+    uf: MA
+  candido_mendes:
+    name: Cândido Mendes
+    uf: MA
+  carutapera:
+    name: Carutapera
+    uf: MA
+  centro_do_guilherme:
+    name: Centro do Guilherme
+    uf: MA
+  centro_novo_do_maranhao:
+    name: Centro Novo do Maranhão
+    uf: MA
+  godofredo_viana:
+    name: Godofredo Viana
+    uf: MA
+  governador_nunes_freire:
+    name: Governador Nunes Freire
+    uf: MA
+  junco_do_maranhao:
+    name: Junco do Maranhão
+    uf: MA
+  luis_domingues:
+    name: Luís Domingues
+    uf: MA
+  maracacume:
+    name: Maracaçumé
+    uf: MA
+  maranhaozinho:
+    name: Maranhãozinho
+    uf: MA
+  turilandia:
+    name: Turilândia
+    uf: MA
+  santa_ines:
+    name: Santa Inês
+    uf: MA
+  altamira_do_maranhao:
+    name: Altamira do Maranhão
+    uf: MA
+  alto_alegre_do_pindare:
+    name: Alto Alegre do Pindaré
+    uf: MA
+  araguana:
+    name: Araguanã
+    uf: MA
+  bom_jardim:
+    name: Bom Jardim
+    uf: MA
+  bom_jesus_das_selvas:
+    name: Bom Jesus das Selvas
+    uf: MA
+  brejo_de_areia:
+    name: Brejo de Areia
+    uf: MA
+  buriticupu:
+    name: Buriticupu
+    uf: MA
+  governador_newton_bello:
+    name: Governador Newton Bello
+    uf: MA
+  lago_da_pedra:
+    name: Lago da Pedra
+    uf: MA
+  lagoa_grande_do_maranhao:
+    name: Lagoa Grande do Maranhão
+    uf: MA
+  maraja_do_sena:
+    name: Marajá do Sena
+    uf: MA
+  nova_olinda_do_maranhao:
+    name: Nova Olinda do Maranhão
+    uf: MA
+  paulo_ramos:
+    name: Paulo Ramos
+    uf: MA
+  pindare_mirim:
+    name: Pindaré-Mirim
+    uf: MA
+  presidente_medici:
+    name: Presidente Médici
+    uf: MA
+  santa_luzia:
+    name: Santa Luzia
+    uf: MA
+  santa_luzia_do_parua:
+    name: Santa Luzia do Paruá
+    uf: MA
+  sao_joao_do_caru:
+    name: São João do Carú
+    uf: MA
+  tufilandia:
+    name: Tufilândia
+    uf: MA
+  vitorino_freire:
+    name: Vitorino Freire
+    uf: MA
+  ze_doca:
+    name: Zé Doca
+    uf: MA
+  chapadinha:
+    name: Chapadinha
+    uf: MA
+  agua_doce_do_maranhao:
+    name: Água Doce do Maranhão
+    uf: MA
+  araioses:
+    name: Araioses
+    uf: MA
+  magalhaes_de_almeida:
+    name: Magalhães de Almeida
+    uf: MA
+  santa_quiteria_do_maranhao:
+    name: Santa Quitéria do Maranhão
+    uf: MA
+  santana_do_maranhao:
+    name: Santana do Maranhão
+    uf: MA
+  sao_bernardo:
+    name: São Bernardo
+    uf: MA
+  anapurus:
+    name: Anapurus
+    uf: MA
+  belagua:
+    name: Belágua
+    uf: MA
+  brejo:
+    name: Brejo
+    uf: MA
+  buriti:
+    name: Buriti
+    uf: MA
+  mata_roma:
+    name: Mata Roma
+    uf: MA
+  milagres_do_maranhao:
+    name: Milagres do Maranhão
+    uf: MA
+  sao_benedito_do_rio_preto:
+    name: São Benedito do Rio Preto
+    uf: MA
+  urbano_santos:
+    name: Urbano Santos
+    uf: MA
+  bacabal:
+    name: Bacabal
+    uf: MA
+  bernardo_do_mearim:
+    name: Bernardo do Mearim
+    uf: MA
+  bom_lugar:
+    name: Bom Lugar
+    uf: MA
+  esperantinopolis:
+    name: Esperantinópolis
+    uf: MA
+  igarape_grande:
+    name: Igarapé Grande
+    uf: MA
+  lago_do_junco:
+    name: Lago do Junco
+    uf: MA
+  lago_verde:
+    name: Lago Verde
+    uf: MA
+  lago_dos_rodrigues:
+    name: Lago dos Rodrigues
+    uf: MA
+  lima_campos:
+    name: Lima Campos
+    uf: MA
+  olho_d_agua_das_cunhas:
+    name: Olho d'Água das Cunhãs
+    uf: MA
+  pedreiras:
+    name: Pedreiras
+    uf: MA
+  pio_xii:
+    name: Pio XII
+    uf: MA
+  pocao_de_pedras:
+    name: Poção de Pedras
+    uf: MA
+  santo_antonio_dos_lopes:
+    name: Santo Antônio dos Lopes
+    uf: MA
+  sao_luis_gonzaga_do_maranhao:
+    name: São Luís Gonzaga do Maranhão
+    uf: MA
+  sao_mateus_do_maranhao:
+    name: São Mateus do Maranhão
+    uf: MA
+  sao_raimundo_do_doca_bezerra:
+    name: São Raimundo do Doca Bezerra
+    uf: MA
+  sao_roberto:
+    name: São Roberto
+    uf: MA
+  satubinha:
+    name: Satubinha
+    uf: MA
+  trizidela_do_vale:
+    name: Trizidela do Vale
+    uf: MA
+  caxias:
+    name: Caxias
+    uf: MA
+  cantanhede:
+    name: Cantanhede
+    uf: MA
+  itapecuru_mirim:
+    name: Itapecuru Mirim
+    uf: MA
+  matoes_do_norte:
+    name: Matões do Norte
+    uf: MA
+  miranda_do_norte:
+    name: Miranda do Norte
+    uf: MA
+  nina_rodrigues:
+    name: Nina Rodrigues
+    uf: MA
+  pirapemas:
+    name: Pirapemas
+    uf: MA
+  presidente_vargas:
+    name: Presidente Vargas
+    uf: MA
+  vargem_grande:
+    name: Vargem Grande
+    uf: MA
+  alto_alegre_do_maranhao:
+    name: Alto Alegre do Maranhão
+    uf: MA
+  capinzal_do_norte:
+    name: Capinzal do Norte
+    uf: MA
+  codo:
+    name: Codó
+    uf: MA
+  coroata:
+    name: Coroatá
+    uf: MA
+  peritoro:
+    name: Peritoró
+    uf: MA
+  timbiras:
+    name: Timbiras
+    uf: MA
+  afonso_cunha:
+    name: Afonso Cunha
+    uf: MA
+  aldeias_altas:
+    name: Aldeias Altas
+    uf: MA
+  coelho_neto:
+    name: Coelho Neto
+    uf: MA
+  duque_bacelar:
+    name: Duque Bacelar
+    uf: MA
+  buriti_bravo:
+    name: Buriti Bravo
+    uf: MA
+  matoes:
+    name: Matões
+    uf: MA
+  parnarama:
+    name: Parnarama
+    uf: MA
+  sao_joao_do_soter:
+    name: São João do Soter
+    uf: MA
+  timon:
+    name: Timon
+    uf: MA
+  barra_do_corda:
+    name: Barra do Corda
+    uf: MA
+  dom_pedro:
+    name: Dom Pedro
+    uf: MA
+  fortuna:
+    name: Fortuna
+    uf: MA
+  goncalves_dias:
+    name: Gonçalves Dias
+    uf: MA
+  governador_archer:
+    name: Governador Archer
+    uf: MA
+  governador_eugenio_barros:
+    name: Governador Eugênio Barros
+    uf: MA
+  governador_luiz_rocha:
+    name: Governador Luiz Rocha
+    uf: MA
+  graca_aranha:
+    name: Graça Aranha
+    uf: MA
+  presidente_dutra:
+    name: Presidente Dutra
+    uf: MA
+  sao_domingos_do_maranhao:
+    name: São Domingos do Maranhão
+    uf: MA
+  sao_jose_dos_basilios:
+    name: São José dos Basílios
+    uf: MA
+  senador_alexandre_costa:
+    name: Senador Alexandre Costa
+    uf: MA
+  arame:
+    name: Arame
+    uf: MA
+  fernando_falcao:
+    name: Fernando Falcão
+    uf: MA
+  formosa_da_serra_negra:
+    name: Formosa da Serra Negra
+    uf: MA
+  grajau:
+    name: Grajaú
+    uf: MA
+  itaipava_do_grajau:
+    name: Itaipava do Grajaú
+    uf: MA
+  jenipapo_dos_vieiras:
+    name: Jenipapo dos Vieiras
+    uf: MA
+  joselandia:
+    name: Joselândia
+    uf: MA
+  santa_filomena_do_maranhao:
+    name: Santa Filomena do Maranhão
+    uf: MA
+  sitio_novo:
+    name: Sítio Novo
+    uf: MA
+  tuntum:
+    name: Tuntum
+    uf: MA
+  imperatriz:
+    name: Imperatriz
+    uf: MA
+  acailandia:
+    name: Açailândia
+    uf: MA
+  amarante_do_maranhao:
+    name: Amarante do Maranhão
+    uf: MA
+  buritirana:
+    name: Buritirana
+    uf: MA
+  cidelandia:
+    name: Cidelândia
+    uf: MA
+  davinopolis:
+    name: Davinópolis
+    uf: MA
+  ribeiraozinho_do_maranhao:
+    name: Ribeirãozinho do Maranhão
+    uf: MA
+  itinga_do_maranhao:
+    name: Itinga do Maranhão
+    uf: MA
+  joao_lisboa:
+    name: João Lisboa
+    uf: MA
+  lajeado_novo:
+    name: Lajeado Novo
+    uf: MA
+  montes_altos:
+    name: Montes Altos
+    uf: MA
+  ribamar_fiquene:
+    name: Ribamar Fiquene
+    uf: MA
+  sao_francisco_do_brejao:
+    name: São Francisco do Brejão
+    uf: MA
+  sao_pedro_da_agua_branca:
+    name: São Pedro da Água Branca
+    uf: MA
+  senador_la_rocque:
+    name: Senador La Rocque
+    uf: MA
+  vila_nova_dos_martirios:
+    name: Vila Nova dos Martírios
+    uf: MA
+  campestre_do_maranhao:
+    name: Campestre do Maranhão
+    uf: MA
+  carolina:
+    name: Carolina
+    uf: MA
+  estreito:
+    name: Estreito
+    uf: MA
+  porto_franco:
+    name: Porto Franco
+    uf: MA
+  sao_joao_do_paraiso:
+    name: São João do Paraíso
+    uf: MA
+  sao_pedro_dos_crentes:
+    name: São Pedro dos Crentes
+    uf: MA
+  colinas:
+    name: Colinas
+    uf: MA
+  barao_de_grajau:
+    name: Barão de Grajaú
+    uf: MA
+  jatoba:
+    name: Jatobá
+    uf: MA
+  lagoa_do_mato:
+    name: Lagoa do Mato
+    uf: MA
+  mirador:
+    name: Mirador
+    uf: MA
+  nova_iorque:
+    name: Nova Iorque
+    uf: MA
+  paraibano:
+    name: Paraibano
+    uf: MA
+  passagem_franca:
+    name: Passagem Franca
+    uf: MA
+  pastos_bons:
+    name: Pastos Bons
+    uf: MA
+  sao_francisco_do_maranhao:
+    name: São Francisco do Maranhão
+    uf: MA
+  sao_joao_dos_patos:
+    name: São João dos Patos
+    uf: MA
+  sucupira_do_norte:
+    name: Sucupira do Norte
+    uf: MA
+  sucupira_do_riachao:
+    name: Sucupira do Riachão
+    uf: MA
+  balsas:
+    name: Balsas
+    uf: MA
+  alto_parnaiba:
+    name: Alto Parnaíba
+    uf: MA
+  feira_nova_do_maranhao:
+    name: Feira Nova do Maranhão
+    uf: MA
+  riachao:
+    name: Riachão
+    uf: MA
+  tasso_fragoso:
+    name: Tasso Fragoso
+    uf: MA
+  benedito_leite:
+    name: Benedito Leite
+    uf: MA
+  fortaleza_dos_nogueiras:
+    name: Fortaleza dos Nogueiras
+    uf: MA
+  loreto:
+    name: Loreto
+    uf: MA
+  nova_colinas:
+    name: Nova Colinas
+    uf: MA
+  sambaiba:
+    name: Sambaíba
+    uf: MA
+  sao_domingos_do_azeitao:
+    name: São Domingos do Azeitão
+    uf: MA
+  sao_felix_de_balsas:
+    name: São Félix de Balsas
+    uf: MA
+  sao_raimundo_das_mangabeiras:
+    name: São Raimundo das Mangabeiras
+    uf: MA
+zones:
+  z_grande_sao_luis:
+    name: Grande São Luís
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_lencois_e_munim:
+    name: Lençóis e Munim
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_baixada:
+    name: Baixada
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_litoral_ocidental:
+    name: Litoral Ocidental
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_gurupi:
+    name: Gurupi
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_pindare:
+    name: Pindaré
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_baixo_parnaiba:
+    name: Baixo Parnaíba
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_mearim:
+    name: Mearim
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_itapecuru_e_cocais:
+    name: Itapecuru e Cocais
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_centro:
+    name: Centro
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_regiao_tocantina:
+    name: Região Tocantina
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sertao:
+    name: Sertão
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_sul:
+    name: Sul
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+locations:
+- id: sao_luis
+  name: São Luís
+  zone: z_grande_sao_luis
+  municipality: sao_luis
+  type: city
+  latitude: -2.53874
+  longitude: -44.2825
+  aliases:
+  - São Luís
+  - sao luis
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2111300
+  regiao_planejamento: Aglomeração Urbana de São Luís
+- id: paco_do_lumiar
+  name: Paço do Lumiar
+  zone: z_grande_sao_luis
+  municipality: paco_do_lumiar
+  type: city
+  latitude: -2.51657
+  longitude: -44.1019
+  aliases:
+  - Paço do Lumiar
+  - paco do lumiar
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107506
+  regiao_planejamento: Aglomeração Urbana de São Luís
+- id: raposa
+  name: Raposa
+  zone: z_grande_sao_luis
+  municipality: raposa
+  type: city
+  latitude: -2.4254
+  longitude: -44.0973
+  aliases:
+  - Raposa
+  - raposa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109452
+  regiao_planejamento: Aglomeração Urbana de São Luís
+- id: sao_jose_de_ribamar
+  name: São José de Ribamar
+  zone: z_grande_sao_luis
+  municipality: sao_jose_de_ribamar
+  type: city
+  latitude: -2.54704
+  longitude: -44.0597
+  aliases:
+  - São José de Ribamar
+  - sao jose de ribamar
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111201
+  regiao_planejamento: Aglomeração Urbana de São Luís
+- id: barreirinhas
+  name: Barreirinhas
+  zone: z_lencois_e_munim
+  municipality: barreirinhas
+  type: city
+  latitude: -2.75863
+  longitude: -42.8232
+  aliases:
+  - Barreirinhas
+  - barreirinhas
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2101707
+  regiao_planejamento: Lençóis Maranhenses
+- id: humberto_de_campos
+  name: Humberto de Campos
+  zone: z_lencois_e_munim
+  municipality: humberto_de_campos
+  type: city
+  latitude: -2.59828
+  longitude: -43.4649
+  aliases:
+  - Humberto de Campos
+  - humberto de campos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105005
+  regiao_planejamento: Lençóis Maranhenses
+- id: paulino_neves
+  name: Paulino Neves
+  zone: z_lencois_e_munim
+  municipality: paulino_neves
+  type: city
+  latitude: -2.72094
+  longitude: -42.5258
+  aliases:
+  - Paulino Neves
+  - paulino neves
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108058
+  regiao_planejamento: Lençóis Maranhenses
+- id: primeira_cruz
+  name: Primeira Cruz
+  zone: z_lencois_e_munim
+  municipality: primeira_cruz
+  type: city
+  latitude: -2.50568
+  longitude: -43.4232
+  aliases:
+  - Primeira Cruz
+  - primeira cruz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109403
+  regiao_planejamento: Lençóis Maranhenses
+- id: santo_amaro_do_maranhao
+  name: Santo Amaro do Maranhão
+  zone: z_lencois_e_munim
+  municipality: santo_amaro_do_maranhao
+  type: city
+  latitude: -2.50068
+  longitude: -43.238
+  aliases:
+  - Santo Amaro do Maranhão
+  - santo amaro do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110278
+  regiao_planejamento: Lençóis Maranhenses
+- id: tutoia
+  name: Tutóia
+  zone: z_lencois_e_munim
+  municipality: tutoia
+  type: city
+  latitude: -2.76141
+  longitude: -42.2755
+  aliases:
+  - Tutóia
+  - tutoia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112506
+  regiao_planejamento: Lençóis Maranhenses
+- id: axixa
+  name: Axixá
+  zone: z_lencois_e_munim
+  municipality: axixa
+  type: city
+  latitude: -2.83939
+  longitude: -44.062
+  aliases:
+  - Axixá
+  - axixa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101103
+  regiao_planejamento: Rosário
+- id: bacabeira
+  name: Bacabeira
+  zone: z_lencois_e_munim
+  municipality: bacabeira
+  type: city
+  latitude: -2.96452
+  longitude: -44.3164
+  aliases:
+  - Bacabeira
+  - bacabeira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101251
+  regiao_planejamento: Rosário
+- id: cachoeira_grande
+  name: Cachoeira Grande
+  zone: z_lencois_e_munim
+  municipality: cachoeira_grande
+  type: city
+  latitude: -2.93074
+  longitude: -44.0528
+  aliases:
+  - Cachoeira Grande
+  - cachoeira grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102374
+  regiao_planejamento: Rosário
+- id: icatu
+  name: Icatu
+  zone: z_lencois_e_munim
+  municipality: icatu
+  type: city
+  latitude: -2.77206
+  longitude: -44.0501
+  aliases:
+  - Icatu
+  - icatu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105104
+  regiao_planejamento: Rosário
+- id: morros
+  name: Morros
+  zone: z_lencois_e_munim
+  municipality: morros
+  type: city
+  latitude: -2.85379
+  longitude: -44.0357
+  aliases:
+  - Morros
+  - morros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107100
+  regiao_planejamento: Rosário
+- id: presidente_juscelino
+  name: Presidente Juscelino
+  zone: z_lencois_e_munim
+  municipality: presidente_juscelino
+  type: city
+  latitude: -2.91872
+  longitude: -44.0715
+  aliases:
+  - Presidente Juscelino
+  - presidente juscelino
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109205
+  regiao_planejamento: Rosário
+- id: rosario
+  name: Rosário
+  zone: z_lencois_e_munim
+  municipality: rosario
+  type: city
+  latitude: -2.93444
+  longitude: -44.2531
+  aliases:
+  - Rosário
+  - rosario
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109601
+  regiao_planejamento: Rosário
+- id: santa_rita
+  name: Santa Rita
+  zone: z_lencois_e_munim
+  municipality: santa_rita
+  type: city
+  latitude: -3.14241
+  longitude: -44.3211
+  aliases:
+  - Santa Rita
+  - santa rita
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110203
+  regiao_planejamento: Rosário
+- id: pinheiro
+  name: Pinheiro
+  zone: z_baixada
+  municipality: pinheiro
+  type: city
+  latitude: -2.52224
+  longitude: -45.0788
+  aliases:
+  - Pinheiro
+  - pinheiro
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2108603
+  regiao_planejamento: Baixada Maranhense
+- id: anajatuba
+  name: Anajatuba
+  zone: z_baixada
+  municipality: anajatuba
+  type: city
+  latitude: -3.26269
+  longitude: -44.6126
+  aliases:
+  - Anajatuba
+  - anajatuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100709
+  regiao_planejamento: Baixada Maranhense
+- id: arari
+  name: Arari
+  zone: z_baixada
+  municipality: arari
+  type: city
+  latitude: -3.45214
+  longitude: -44.7665
+  aliases:
+  - Arari
+  - arari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101004
+  regiao_planejamento: Baixada Maranhense
+- id: bela_vista_do_maranhao
+  name: Bela Vista do Maranhão
+  zone: z_baixada
+  municipality: bela_vista_do_maranhao
+  type: city
+  latitude: -3.72618
+  longitude: -45.3075
+  aliases:
+  - Bela Vista do Maranhão
+  - bela vista do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101772
+  regiao_planejamento: Baixada Maranhense
+- id: cajari
+  name: Cajari
+  zone: z_baixada
+  municipality: cajari
+  type: city
+  latitude: -3.32742
+  longitude: -45.0145
+  aliases:
+  - Cajari
+  - cajari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102507
+  regiao_planejamento: Baixada Maranhense
+- id: conceicao_do_lago_acu
+  name: Conceição do Lago-Açu
+  zone: z_baixada
+  municipality: conceicao_do_lago_acu
+  type: city
+  latitude: -3.85142
+  longitude: -44.8895
+  aliases:
+  - Conceição do Lago-Açu
+  - conceicao do lago-acu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103554
+  regiao_planejamento: Baixada Maranhense
+- id: igarape_do_meio
+  name: Igarapé do Meio
+  zone: z_baixada
+  municipality: igarape_do_meio
+  type: city
+  latitude: -3.65771
+  longitude: -45.2114
+  aliases:
+  - Igarapé do Meio
+  - igarape do meio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105153
+  regiao_planejamento: Baixada Maranhense
+- id: matinha
+  name: Matinha
+  zone: z_baixada
+  municipality: matinha
+  type: city
+  latitude: -3.09849
+  longitude: -45.035
+  aliases:
+  - Matinha
+  - matinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106508
+  regiao_planejamento: Baixada Maranhense
+- id: moncao
+  name: Monção
+  zone: z_baixada
+  municipality: moncao
+  type: city
+  latitude: -3.48125
+  longitude: -45.2496
+  aliases:
+  - Monção
+  - moncao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106904
+  regiao_planejamento: Baixada Maranhense
+- id: olinda_nova_do_maranhao
+  name: Olinda Nova do Maranhão
+  zone: z_baixada
+  municipality: olinda_nova_do_maranhao
+  type: city
+  latitude: -2.99295
+  longitude: -44.9897
+  aliases:
+  - Olinda Nova do Maranhão
+  - olinda nova do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107456
+  regiao_planejamento: Baixada Maranhense
+- id: palmeirandia
+  name: Palmeirândia
+  zone: z_baixada
+  municipality: palmeirandia
+  type: city
+  latitude: -2.64433
+  longitude: -44.8933
+  aliases:
+  - Palmeirândia
+  - palmeirandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107605
+  regiao_planejamento: Baixada Maranhense
+- id: pedro_do_rosario
+  name: Pedro do Rosário
+  zone: z_baixada
+  municipality: pedro_do_rosario
+  type: city
+  latitude: -2.97272
+  longitude: -45.3493
+  aliases:
+  - Pedro do Rosário
+  - pedro do rosario
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108256
+  regiao_planejamento: Baixada Maranhense
+- id: penalva
+  name: Penalva
+  zone: z_baixada
+  municipality: penalva
+  type: city
+  latitude: -3.27674
+  longitude: -45.1768
+  aliases:
+  - Penalva
+  - penalva
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108306
+  regiao_planejamento: Baixada Maranhense
+- id: peri_mirim
+  name: Peri Mirim
+  zone: z_baixada
+  municipality: peri_mirim
+  type: city
+  latitude: -2.57676
+  longitude: -44.8504
+  aliases:
+  - Peri Mirim
+  - peri mirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108405
+  regiao_planejamento: Baixada Maranhense
+- id: presidente_sarney
+  name: Presidente Sarney
+  zone: z_baixada
+  municipality: presidente_sarney
+  type: city
+  latitude: -2.58799
+  longitude: -45.3595
+  aliases:
+  - Presidente Sarney
+  - presidente sarney
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109270
+  regiao_planejamento: Baixada Maranhense
+- id: santa_helena
+  name: Santa Helena
+  zone: z_baixada
+  municipality: santa_helena
+  type: city
+  latitude: -2.24426
+  longitude: -45.29
+  aliases:
+  - Santa Helena
+  - santa helena
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109809
+  regiao_planejamento: Baixada Maranhense
+- id: sao_bento
+  name: São Bento
+  zone: z_baixada
+  municipality: sao_bento
+  type: city
+  latitude: -2.69781
+  longitude: -44.8289
+  aliases:
+  - São Bento
+  - sao bento
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110500
+  regiao_planejamento: Baixada Maranhense
+- id: sao_joao_batista
+  name: São João Batista
+  zone: z_baixada
+  municipality: sao_joao_batista
+  type: city
+  latitude: -2.95398
+  longitude: -44.7953
+  aliases:
+  - São João Batista
+  - sao joao batista
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111003
+  regiao_planejamento: Baixada Maranhense
+- id: sao_vicente_ferrer
+  name: São Vicente Ferrer
+  zone: z_baixada
+  municipality: sao_vicente_ferrer
+  type: city
+  latitude: -2.89487
+  longitude: -44.8681
+  aliases:
+  - São Vicente Ferrer
+  - sao vicente ferrer
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111706
+  regiao_planejamento: Baixada Maranhense
+- id: viana
+  name: Viana
+  zone: z_baixada
+  municipality: viana
+  type: city
+  latitude: -3.20451
+  longitude: -44.9912
+  aliases:
+  - Viana
+  - viana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112803
+  regiao_planejamento: Baixada Maranhense
+- id: vitoria_do_mearim
+  name: Vitória do Mearim
+  zone: z_baixada
+  municipality: vitoria_do_mearim
+  type: city
+  latitude: -3.45125
+  longitude: -44.8643
+  aliases:
+  - Vitória do Mearim
+  - vitoria do mearim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112902
+  regiao_planejamento: Baixada Maranhense
+- id: cururupu
+  name: Cururupu
+  zone: z_litoral_ocidental
+  municipality: cururupu
+  type: city
+  latitude: -1.81475
+  longitude: -44.8644
+  aliases:
+  - Cururupu
+  - cururupu
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2103703
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: alcantara
+  name: Alcântara
+  zone: z_litoral_ocidental
+  municipality: alcantara
+  type: city
+  latitude: -2.39574
+  longitude: -44.4062
+  aliases:
+  - Alcântara
+  - alcantara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100204
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: apicum_acu
+  name: Apicum-Açu
+  zone: z_litoral_ocidental
+  municipality: apicum_acu
+  type: city
+  latitude: -1.45862
+  longitude: -45.0864
+  aliases:
+  - Apicum-Açu
+  - apicum-acu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100832
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: bacuri
+  name: Bacuri
+  zone: z_litoral_ocidental
+  municipality: bacuri
+  type: city
+  latitude: -1.6965
+  longitude: -45.1328
+  aliases:
+  - Bacuri
+  - bacuri
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101301
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: bacurituba
+  name: Bacurituba
+  zone: z_litoral_ocidental
+  municipality: bacurituba
+  type: city
+  latitude: -2.71
+  longitude: -44.7329
+  aliases:
+  - Bacurituba
+  - bacurituba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101350
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: bequimao
+  name: Bequimão
+  zone: z_litoral_ocidental
+  municipality: bequimao
+  type: city
+  latitude: -2.44162
+  longitude: -44.7842
+  aliases:
+  - Bequimão
+  - bequimao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101905
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: cajapio
+  name: Cajapió
+  zone: z_litoral_ocidental
+  municipality: cajapio
+  type: city
+  latitude: -2.87326
+  longitude: -44.6741
+  aliases:
+  - Cajapió
+  - cajapio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102408
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: cedral
+  name: Cedral
+  zone: z_litoral_ocidental
+  municipality: cedral
+  type: city
+  latitude: -2.00027
+  longitude: -44.5281
+  aliases:
+  - Cedral
+  - cedral
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103109
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: central_do_maranhao
+  name: Central do Maranhão
+  zone: z_litoral_ocidental
+  municipality: central_do_maranhao
+  type: city
+  latitude: -2.19831
+  longitude: -44.8254
+  aliases:
+  - Central do Maranhão
+  - central do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103125
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: guimaraes
+  name: Guimarães
+  zone: z_litoral_ocidental
+  municipality: guimaraes
+  type: city
+  latitude: -2.12755
+  longitude: -44.602
+  aliases:
+  - Guimarães
+  - guimaraes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104909
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: mirinzal
+  name: Mirinzal
+  zone: z_litoral_ocidental
+  municipality: mirinzal
+  type: city
+  latitude: -2.07094
+  longitude: -44.7787
+  aliases:
+  - Mirinzal
+  - mirinzal
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106805
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: porto_rico_do_maranhao
+  name: Porto Rico do Maranhão
+  zone: z_litoral_ocidental
+  municipality: porto_rico_do_maranhao
+  type: city
+  latitude: -1.85925
+  longitude: -44.5842
+  aliases:
+  - Porto Rico do Maranhão
+  - porto rico do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109056
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: serrano_do_maranhao
+  name: Serrano do Maranhão
+  zone: z_litoral_ocidental
+  municipality: serrano_do_maranhao
+  type: city
+  latitude: -1.85229
+  longitude: -45.1207
+  aliases:
+  - Serrano do Maranhão
+  - serrano do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111789
+  regiao_planejamento: Litoral Ocidental Maranhense
+- id: turiacu
+  name: Turiaçu
+  zone: z_gurupi
+  municipality: turiacu
+  type: city
+  latitude: -1.65893
+  longitude: -45.3798
+  aliases:
+  - Turiaçu
+  - turiacu
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2112407
+  regiao_planejamento: Gurupi
+- id: amapa_do_maranhao
+  name: Amapá do Maranhão
+  zone: z_gurupi
+  municipality: amapa_do_maranhao
+  type: city
+  latitude: -1.67524
+  longitude: -46.0024
+  aliases:
+  - Amapá do Maranhão
+  - amapa do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100550
+  regiao_planejamento: Gurupi
+- id: boa_vista_do_gurupi
+  name: Boa Vista do Gurupi
+  zone: z_gurupi
+  municipality: boa_vista_do_gurupi
+  type: city
+  latitude: -1.77614
+  longitude: -46.3002
+  aliases:
+  - Boa Vista do Gurupi
+  - boa vista do gurupi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101970
+  regiao_planejamento: Gurupi
+- id: candido_mendes
+  name: Cândido Mendes
+  zone: z_gurupi
+  municipality: candido_mendes
+  type: city
+  latitude: -1.43265
+  longitude: -45.7161
+  aliases:
+  - Cândido Mendes
+  - candido mendes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102606
+  regiao_planejamento: Gurupi
+- id: carutapera
+  name: Carutapera
+  zone: z_gurupi
+  municipality: carutapera
+  type: city
+  latitude: -1.19696
+  longitude: -46.0085
+  aliases:
+  - Carutapera
+  - carutapera
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102903
+  regiao_planejamento: Gurupi
+- id: centro_do_guilherme
+  name: Centro do Guilherme
+  zone: z_gurupi
+  municipality: centro_do_guilherme
+  type: city
+  latitude: -2.44891
+  longitude: -46.0345
+  aliases:
+  - Centro do Guilherme
+  - centro do guilherme
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103158
+  regiao_planejamento: Gurupi
+- id: centro_novo_do_maranhao
+  name: Centro Novo do Maranhão
+  zone: z_gurupi
+  municipality: centro_novo_do_maranhao
+  type: city
+  latitude: -2.12696
+  longitude: -46.1228
+  aliases:
+  - Centro Novo do Maranhão
+  - centro novo do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103174
+  regiao_planejamento: Gurupi
+- id: godofredo_viana
+  name: Godofredo Viana
+  zone: z_gurupi
+  municipality: godofredo_viana
+  type: city
+  latitude: -1.40259
+  longitude: -45.7795
+  aliases:
+  - Godofredo Viana
+  - godofredo viana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104305
+  regiao_planejamento: Gurupi
+- id: governador_nunes_freire
+  name: Governador Nunes Freire
+  zone: z_gurupi
+  municipality: governador_nunes_freire
+  type: city
+  latitude: -2.12899
+  longitude: -45.8777
+  aliases:
+  - Governador Nunes Freire
+  - governador nunes freire
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104677
+  regiao_planejamento: Gurupi
+- id: junco_do_maranhao
+  name: Junco do Maranhão
+  zone: z_gurupi
+  municipality: junco_do_maranhao
+  type: city
+  latitude: -1.83888
+  longitude: -46.09
+  aliases:
+  - Junco do Maranhão
+  - junco do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105658
+  regiao_planejamento: Gurupi
+- id: luis_domingues
+  name: Luís Domingues
+  zone: z_gurupi
+  municipality: luis_domingues
+  type: city
+  latitude: -1.27492
+  longitude: -45.867
+  aliases:
+  - Luís Domingues
+  - luis domingues
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106201
+  regiao_planejamento: Gurupi
+- id: maracacume
+  name: Maracaçumé
+  zone: z_gurupi
+  municipality: maracacume
+  type: city
+  latitude: -2.04918
+  longitude: -45.9587
+  aliases:
+  - Maracaçumé
+  - maracacume
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106326
+  regiao_planejamento: Gurupi
+- id: maranhaozinho
+  name: Maranhãozinho
+  zone: z_gurupi
+  municipality: maranhaozinho
+  type: city
+  latitude: -2.24078
+  longitude: -45.8507
+  aliases:
+  - Maranhãozinho
+  - maranhaozinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106375
+  regiao_planejamento: Gurupi
+- id: turilandia
+  name: Turilândia
+  zone: z_gurupi
+  municipality: turilandia
+  type: city
+  latitude: -2.21638
+  longitude: -45.3044
+  aliases:
+  - Turilândia
+  - turilandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112456
+  regiao_planejamento: Gurupi
+- id: santa_ines
+  name: Santa Inês
+  zone: z_pindare
+  municipality: santa_ines
+  type: city
+  latitude: -3.65112
+  longitude: -45.3774
+  aliases:
+  - Santa Inês
+  - santa ines
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2109908
+  regiao_planejamento: Pindaré
+- id: altamira_do_maranhao
+  name: Altamira do Maranhão
+  zone: z_pindare
+  municipality: altamira_do_maranhao
+  type: city
+  latitude: -4.16598
+  longitude: -45.4706
+  aliases:
+  - Altamira do Maranhão
+  - altamira do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100402
+  regiao_planejamento: Pindaré
+- id: alto_alegre_do_pindare
+  name: Alto Alegre do Pindaré
+  zone: z_pindare
+  municipality: alto_alegre_do_pindare
+  type: city
+  latitude: -3.66689
+  longitude: -45.8421
+  aliases:
+  - Alto Alegre do Pindaré
+  - alto alegre do pindare
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100477
+  regiao_planejamento: Pindaré
+- id: araguana
+  name: Araguanã
+  zone: z_pindare
+  municipality: araguana
+  type: city
+  latitude: -2.94644
+  longitude: -45.6589
+  aliases:
+  - Araguanã
+  - araguana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100873
+  regiao_planejamento: Pindaré
+- id: bom_jardim
+  name: Bom Jardim
+  zone: z_pindare
+  municipality: bom_jardim
+  type: city
+  latitude: -3.54129
+  longitude: -45.606
+  aliases:
+  - Bom Jardim
+  - bom jardim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102002
+  regiao_planejamento: Pindaré
+- id: bom_jesus_das_selvas
+  name: Bom Jesus das Selvas
+  zone: z_pindare
+  municipality: bom_jesus_das_selvas
+  type: city
+  latitude: -4.47638
+  longitude: -46.8641
+  aliases:
+  - Bom Jesus das Selvas
+  - bom jesus das selvas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102036
+  regiao_planejamento: Pindaré
+- id: brejo_de_areia
+  name: Brejo de Areia
+  zone: z_pindare
+  municipality: brejo_de_areia
+  type: city
+  latitude: -4.334
+  longitude: -45.581
+  aliases:
+  - Brejo de Areia
+  - brejo de areia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102150
+  regiao_planejamento: Pindaré
+- id: buriticupu
+  name: Buriticupu
+  zone: z_pindare
+  municipality: buriticupu
+  type: city
+  latitude: -4.32375
+  longitude: -46.4409
+  aliases:
+  - Buriticupu
+  - buriticupu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102325
+  regiao_planejamento: Pindaré
+- id: governador_newton_bello
+  name: Governador Newton Bello
+  zone: z_pindare
+  municipality: governador_newton_bello
+  type: city
+  latitude: -3.43245
+  longitude: -45.6619
+  aliases:
+  - Governador Newton Bello
+  - governador newton bello
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104651
+  regiao_planejamento: Pindaré
+- id: lago_da_pedra
+  name: Lago da Pedra
+  zone: z_pindare
+  municipality: lago_da_pedra
+  type: city
+  latitude: -4.56974
+  longitude: -45.1319
+  aliases:
+  - Lago da Pedra
+  - lago da pedra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105708
+  regiao_planejamento: Pindaré
+- id: lagoa_grande_do_maranhao
+  name: Lagoa Grande do Maranhão
+  zone: z_pindare
+  municipality: lagoa_grande_do_maranhao
+  type: city
+  latitude: -4.98893
+  longitude: -45.3816
+  aliases:
+  - Lagoa Grande do Maranhão
+  - lagoa grande do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105963
+  regiao_planejamento: Pindaré
+- id: maraja_do_sena
+  name: Marajá do Sena
+  zone: z_pindare
+  municipality: maraja_do_sena
+  type: city
+  latitude: -4.62806
+  longitude: -45.4531
+  aliases:
+  - Marajá do Sena
+  - maraja do sena
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106359
+  regiao_planejamento: Pindaré
+- id: nova_olinda_do_maranhao
+  name: Nova Olinda do Maranhão
+  zone: z_pindare
+  municipality: nova_olinda_do_maranhao
+  type: city
+  latitude: -2.84227
+  longitude: -45.6953
+  aliases:
+  - Nova Olinda do Maranhão
+  - nova olinda do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107357
+  regiao_planejamento: Pindaré
+- id: paulo_ramos
+  name: Paulo Ramos
+  zone: z_pindare
+  municipality: paulo_ramos
+  type: city
+  latitude: -4.44485
+  longitude: -45.2398
+  aliases:
+  - Paulo Ramos
+  - paulo ramos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108108
+  regiao_planejamento: Pindaré
+- id: pindare_mirim
+  name: Pindaré-Mirim
+  zone: z_pindare
+  municipality: pindare_mirim
+  type: city
+  latitude: -3.60985
+  longitude: -45.342
+  aliases:
+  - Pindaré-Mirim
+  - pindare-mirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108504
+  regiao_planejamento: Pindaré
+- id: presidente_medici
+  name: Presidente Médici
+  zone: z_pindare
+  municipality: presidente_medici
+  type: city
+  latitude: -2.38991
+  longitude: -45.82
+  aliases:
+  - Presidente Médici
+  - presidente medici
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109239
+  regiao_planejamento: Pindaré
+- id: santa_luzia
+  name: Santa Luzia
+  zone: z_pindare
+  municipality: santa_luzia
+  type: city
+  latitude: -4.06873
+  longitude: -45.69
+  aliases:
+  - Santa Luzia
+  - santa luzia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110005
+  regiao_planejamento: Pindaré
+- id: santa_luzia_do_parua
+  name: Santa Luzia do Paruá
+  zone: z_pindare
+  municipality: santa_luzia_do_parua
+  type: city
+  latitude: -2.51123
+  longitude: -45.7801
+  aliases:
+  - Santa Luzia do Paruá
+  - santa luzia do parua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110039
+  regiao_planejamento: Pindaré
+- id: sao_joao_do_caru
+  name: São João do Carú
+  zone: z_pindare
+  municipality: sao_joao_do_caru
+  type: city
+  latitude: -3.5503
+  longitude: -46.2507
+  aliases:
+  - São João do Carú
+  - sao joao do caru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111029
+  regiao_planejamento: Pindaré
+- id: tufilandia
+  name: Tufilândia
+  zone: z_pindare
+  municipality: tufilandia
+  type: city
+  latitude: -3.67355
+  longitude: -45.6238
+  aliases:
+  - Tufilândia
+  - tufilandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112274
+  regiao_planejamento: Pindaré
+- id: vitorino_freire
+  name: Vitorino Freire
+  zone: z_pindare
+  municipality: vitorino_freire
+  type: city
+  latitude: -4.28184
+  longitude: -45.2505
+  aliases:
+  - Vitorino Freire
+  - vitorino freire
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2113009
+  regiao_planejamento: Pindaré
+- id: ze_doca
+  name: Zé Doca
+  zone: z_pindare
+  municipality: ze_doca
+  type: city
+  latitude: -3.27014
+  longitude: -45.6553
+  aliases:
+  - Zé Doca
+  - ze doca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2114007
+  regiao_planejamento: Pindaré
+- id: chapadinha
+  name: Chapadinha
+  zone: z_baixo_parnaiba
+  municipality: chapadinha
+  type: city
+  latitude: -3.73875
+  longitude: -43.3538
+  aliases:
+  - Chapadinha
+  - chapadinha
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2103208
+  regiao_planejamento: Chapadinha
+- id: agua_doce_do_maranhao
+  name: Água Doce do Maranhão
+  zone: z_baixo_parnaiba
+  municipality: agua_doce_do_maranhao
+  type: city
+  latitude: -2.84048
+  longitude: -42.1189
+  aliases:
+  - Água Doce do Maranhão
+  - agua doce do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100154
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: araioses
+  name: Araioses
+  zone: z_baixo_parnaiba
+  municipality: araioses
+  type: city
+  latitude: -2.89091
+  longitude: -41.905
+  aliases:
+  - Araioses
+  - araioses
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100907
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: magalhaes_de_almeida
+  name: Magalhães de Almeida
+  zone: z_baixo_parnaiba
+  municipality: magalhaes_de_almeida
+  type: city
+  latitude: -3.39232
+  longitude: -42.2117
+  aliases:
+  - Magalhães de Almeida
+  - magalhaes de almeida
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106300
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: santa_quiteria_do_maranhao
+  name: Santa Quitéria do Maranhão
+  zone: z_baixo_parnaiba
+  municipality: santa_quiteria_do_maranhao
+  type: city
+  latitude: -3.49308
+  longitude: -42.5688
+  aliases:
+  - Santa Quitéria do Maranhão
+  - santa quiteria do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110104
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: santana_do_maranhao
+  name: Santana do Maranhão
+  zone: z_baixo_parnaiba
+  municipality: santana_do_maranhao
+  type: city
+  latitude: -3.109
+  longitude: -42.4064
+  aliases:
+  - Santana do Maranhão
+  - santana do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110237
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: sao_bernardo
+  name: São Bernardo
+  zone: z_baixo_parnaiba
+  municipality: sao_bernardo
+  type: city
+  latitude: -3.37223
+  longitude: -42.4191
+  aliases:
+  - São Bernardo
+  - sao bernardo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110609
+  regiao_planejamento: Baixo Parnaíba Maranhense
+- id: anapurus
+  name: Anapurus
+  zone: z_baixo_parnaiba
+  municipality: anapurus
+  type: city
+  latitude: -3.67577
+  longitude: -43.1014
+  aliases:
+  - Anapurus
+  - anapurus
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100808
+  regiao_planejamento: Chapadinha
+- id: belagua
+  name: Belágua
+  zone: z_baixo_parnaiba
+  municipality: belagua
+  type: city
+  latitude: -3.15485
+  longitude: -43.5122
+  aliases:
+  - Belágua
+  - belagua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101731
+  regiao_planejamento: Chapadinha
+- id: brejo
+  name: Brejo
+  zone: z_baixo_parnaiba
+  municipality: brejo
+  type: city
+  latitude: -3.67796
+  longitude: -42.7527
+  aliases:
+  - Brejo
+  - brejo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102101
+  regiao_planejamento: Chapadinha
+- id: buriti
+  name: Buriti
+  zone: z_baixo_parnaiba
+  municipality: buriti
+  type: city
+  latitude: -3.94169
+  longitude: -42.9179
+  aliases:
+  - Buriti
+  - buriti
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102200
+  regiao_planejamento: Chapadinha
+- id: mata_roma
+  name: Mata Roma
+  zone: z_baixo_parnaiba
+  municipality: mata_roma
+  type: city
+  latitude: -3.62035
+  longitude: -43.1112
+  aliases:
+  - Mata Roma
+  - mata roma
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106409
+  regiao_planejamento: Chapadinha
+- id: milagres_do_maranhao
+  name: Milagres do Maranhão
+  zone: z_baixo_parnaiba
+  municipality: milagres_do_maranhao
+  type: city
+  latitude: -3.57443
+  longitude: -42.6131
+  aliases:
+  - Milagres do Maranhão
+  - milagres do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106672
+  regiao_planejamento: Chapadinha
+- id: sao_benedito_do_rio_preto
+  name: São Benedito do Rio Preto
+  zone: z_baixo_parnaiba
+  municipality: sao_benedito_do_rio_preto
+  type: city
+  latitude: -3.33515
+  longitude: -43.5287
+  aliases:
+  - São Benedito do Rio Preto
+  - sao benedito do rio preto
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110401
+  regiao_planejamento: Chapadinha
+- id: urbano_santos
+  name: Urbano Santos
+  zone: z_baixo_parnaiba
+  municipality: urbano_santos
+  type: city
+  latitude: -3.20642
+  longitude: -43.3878
+  aliases:
+  - Urbano Santos
+  - urbano santos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112605
+  regiao_planejamento: Chapadinha
+- id: bacabal
+  name: Bacabal
+  zone: z_mearim
+  municipality: bacabal
+  type: city
+  latitude: -4.22447
+  longitude: -44.7832
+  aliases:
+  - Bacabal
+  - bacabal
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2101202
+  regiao_planejamento: Médio Mearim
+- id: bernardo_do_mearim
+  name: Bernardo do Mearim
+  zone: z_mearim
+  municipality: bernardo_do_mearim
+  type: city
+  latitude: -4.62666
+  longitude: -44.7608
+  aliases:
+  - Bernardo do Mearim
+  - bernardo do mearim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101939
+  regiao_planejamento: Médio Mearim
+- id: bom_lugar
+  name: Bom Lugar
+  zone: z_mearim
+  municipality: bom_lugar
+  type: city
+  latitude: -4.37311
+  longitude: -45.0326
+  aliases:
+  - Bom Lugar
+  - bom lugar
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102077
+  regiao_planejamento: Médio Mearim
+- id: esperantinopolis
+  name: Esperantinópolis
+  zone: z_mearim
+  municipality: esperantinopolis
+  type: city
+  latitude: -4.87938
+  longitude: -44.6926
+  aliases:
+  - Esperantinópolis
+  - esperantinopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104008
+  regiao_planejamento: Médio Mearim
+- id: igarape_grande
+  name: Igarapé Grande
+  zone: z_mearim
+  municipality: igarape_grande
+  type: city
+  latitude: -4.6625
+  longitude: -44.8558
+  aliases:
+  - Igarapé Grande
+  - igarape grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105203
+  regiao_planejamento: Médio Mearim
+- id: lago_do_junco
+  name: Lago do Junco
+  zone: z_mearim
+  municipality: lago_do_junco
+  type: city
+  latitude: -4.609
+  longitude: -45.049
+  aliases:
+  - Lago do Junco
+  - lago do junco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105807
+  regiao_planejamento: Médio Mearim
+- id: lago_verde
+  name: Lago Verde
+  zone: z_mearim
+  municipality: lago_verde
+  type: city
+  latitude: -3.94661
+  longitude: -44.826
+  aliases:
+  - Lago Verde
+  - lago verde
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105906
+  regiao_planejamento: Médio Mearim
+- id: lago_dos_rodrigues
+  name: Lago dos Rodrigues
+  zone: z_mearim
+  municipality: lago_dos_rodrigues
+  type: city
+  latitude: -4.61173
+  longitude: -44.9798
+  aliases:
+  - Lago dos Rodrigues
+  - lago dos rodrigues
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105948
+  regiao_planejamento: Médio Mearim
+- id: lima_campos
+  name: Lima Campos
+  zone: z_mearim
+  municipality: lima_campos
+  type: city
+  latitude: -4.51837
+  longitude: -44.4646
+  aliases:
+  - Lima Campos
+  - lima campos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106003
+  regiao_planejamento: Médio Mearim
+- id: olho_d_agua_das_cunhas
+  name: Olho d'Água das Cunhãs
+  zone: z_mearim
+  municipality: olho_d_agua_das_cunhas
+  type: city
+  latitude: -4.13417
+  longitude: -45.1163
+  aliases:
+  - Olho d'Água das Cunhãs
+  - olho d'agua das cunhas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107407
+  regiao_planejamento: Médio Mearim
+- id: pedreiras
+  name: Pedreiras
+  zone: z_mearim
+  municipality: pedreiras
+  type: city
+  latitude: -4.56482
+  longitude: -44.6006
+  aliases:
+  - Pedreiras
+  - pedreiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108207
+  regiao_planejamento: Médio Mearim
+- id: pio_xii
+  name: Pio XII
+  zone: z_mearim
+  municipality: pio_xii
+  type: city
+  latitude: -3.89315
+  longitude: -45.1759
+  aliases:
+  - Pio XII
+  - pio xii
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108702
+  regiao_planejamento: Médio Mearim
+- id: pocao_de_pedras
+  name: Poção de Pedras
+  zone: z_mearim
+  municipality: pocao_de_pedras
+  type: city
+  latitude: -4.74626
+  longitude: -44.9432
+  aliases:
+  - Poção de Pedras
+  - pocao de pedras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108900
+  regiao_planejamento: Médio Mearim
+- id: santo_antonio_dos_lopes
+  name: Santo Antônio dos Lopes
+  zone: z_mearim
+  municipality: santo_antonio_dos_lopes
+  type: city
+  latitude: -4.86613
+  longitude: -44.3653
+  aliases:
+  - Santo Antônio dos Lopes
+  - santo antonio dos lopes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110302
+  regiao_planejamento: Médio Mearim
+- id: sao_luis_gonzaga_do_maranhao
+  name: São Luís Gonzaga do Maranhão
+  zone: z_mearim
+  municipality: sao_luis_gonzaga_do_maranhao
+  type: city
+  latitude: -4.38541
+  longitude: -44.6654
+  aliases:
+  - São Luís Gonzaga do Maranhão
+  - sao luis gonzaga do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111409
+  regiao_planejamento: Médio Mearim
+- id: sao_mateus_do_maranhao
+  name: São Mateus do Maranhão
+  zone: z_mearim
+  municipality: sao_mateus_do_maranhao
+  type: city
+  latitude: -4.03736
+  longitude: -44.4707
+  aliases:
+  - São Mateus do Maranhão
+  - sao mateus do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111508
+  regiao_planejamento: Médio Mearim
+- id: sao_raimundo_do_doca_bezerra
+  name: São Raimundo do Doca Bezerra
+  zone: z_mearim
+  municipality: sao_raimundo_do_doca_bezerra
+  type: city
+  latitude: -5.11053
+  longitude: -45.0696
+  aliases:
+  - São Raimundo do Doca Bezerra
+  - sao raimundo do doca bezerra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111631
+  regiao_planejamento: Médio Mearim
+- id: sao_roberto
+  name: São Roberto
+  zone: z_mearim
+  municipality: sao_roberto
+  type: city
+  latitude: -5.0231
+  longitude: -45.001
+  aliases:
+  - São Roberto
+  - sao roberto
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111672
+  regiao_planejamento: Médio Mearim
+- id: satubinha
+  name: Satubinha
+  zone: z_mearim
+  municipality: satubinha
+  type: city
+  latitude: -4.04913
+  longitude: -45.2457
+  aliases:
+  - Satubinha
+  - satubinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111722
+  regiao_planejamento: Médio Mearim
+- id: trizidela_do_vale
+  name: Trizidela do Vale
+  zone: z_mearim
+  municipality: trizidela_do_vale
+  type: city
+  latitude: -4.538
+  longitude: -44.628
+  aliases:
+  - Trizidela do Vale
+  - trizidela do vale
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112233
+  regiao_planejamento: Médio Mearim
+- id: caxias
+  name: Caxias
+  zone: z_itapecuru_e_cocais
+  municipality: caxias
+  type: city
+  latitude: -4.86505
+  longitude: -43.3617
+  aliases:
+  - Caxias
+  - caxias
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2103000
+  regiao_planejamento: Caxias
+- id: cantanhede
+  name: Cantanhede
+  zone: z_itapecuru_e_cocais
+  municipality: cantanhede
+  type: city
+  latitude: -3.63757
+  longitude: -44.383
+  aliases:
+  - Cantanhede
+  - cantanhede
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102705
+  regiao_planejamento: Itapecuru Mirim
+- id: itapecuru_mirim
+  name: Itapecuru Mirim
+  zone: z_itapecuru_e_cocais
+  municipality: itapecuru_mirim
+  type: city
+  latitude: -3.40202
+  longitude: -44.3508
+  aliases:
+  - Itapecuru Mirim
+  - itapecuru mirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105401
+  regiao_planejamento: Itapecuru Mirim
+- id: matoes_do_norte
+  name: Matões do Norte
+  zone: z_itapecuru_e_cocais
+  municipality: matoes_do_norte
+  type: city
+  latitude: -3.6244
+  longitude: -44.5468
+  aliases:
+  - Matões do Norte
+  - matoes do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106631
+  regiao_planejamento: Itapecuru Mirim
+- id: miranda_do_norte
+  name: Miranda do Norte
+  zone: z_itapecuru_e_cocais
+  municipality: miranda_do_norte
+  type: city
+  latitude: -3.56313
+  longitude: -44.5814
+  aliases:
+  - Miranda do Norte
+  - miranda do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106755
+  regiao_planejamento: Itapecuru Mirim
+- id: nina_rodrigues
+  name: Nina Rodrigues
+  zone: z_itapecuru_e_cocais
+  municipality: nina_rodrigues
+  type: city
+  latitude: -3.46788
+  longitude: -43.9134
+  aliases:
+  - Nina Rodrigues
+  - nina rodrigues
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107209
+  regiao_planejamento: Itapecuru Mirim
+- id: pirapemas
+  name: Pirapemas
+  zone: z_itapecuru_e_cocais
+  municipality: pirapemas
+  type: city
+  latitude: -3.72041
+  longitude: -44.2216
+  aliases:
+  - Pirapemas
+  - pirapemas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108801
+  regiao_planejamento: Itapecuru Mirim
+- id: presidente_vargas
+  name: Presidente Vargas
+  zone: z_itapecuru_e_cocais
+  municipality: presidente_vargas
+  type: city
+  latitude: -3.40787
+  longitude: -44.0234
+  aliases:
+  - Presidente Vargas
+  - presidente vargas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109304
+  regiao_planejamento: Itapecuru Mirim
+- id: vargem_grande
+  name: Vargem Grande
+  zone: z_itapecuru_e_cocais
+  municipality: vargem_grande
+  type: city
+  latitude: -3.53639
+  longitude: -43.917
+  aliases:
+  - Vargem Grande
+  - vargem grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112704
+  regiao_planejamento: Itapecuru Mirim
+- id: alto_alegre_do_maranhao
+  name: Alto Alegre do Maranhão
+  zone: z_itapecuru_e_cocais
+  municipality: alto_alegre_do_maranhao
+  type: city
+  latitude: -4.213
+  longitude: -44.446
+  aliases:
+  - Alto Alegre do Maranhão
+  - alto alegre do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100436
+  regiao_planejamento: Codó
+- id: capinzal_do_norte
+  name: Capinzal do Norte
+  zone: z_itapecuru_e_cocais
+  municipality: capinzal_do_norte
+  type: city
+  latitude: -4.7236
+  longitude: -44.328
+  aliases:
+  - Capinzal do Norte
+  - capinzal do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102754
+  regiao_planejamento: Codó
+- id: codo
+  name: Codó
+  zone: z_itapecuru_e_cocais
+  municipality: codo
+  type: city
+  latitude: -4.45562
+  longitude: -43.8924
+  aliases:
+  - Codó
+  - codo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103307
+  regiao_planejamento: Codó
+- id: coroata
+  name: Coroatá
+  zone: z_itapecuru_e_cocais
+  municipality: coroata
+  type: city
+  latitude: -4.13442
+  longitude: -44.1244
+  aliases:
+  - Coroatá
+  - coroata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103604
+  regiao_planejamento: Codó
+- id: peritoro
+  name: Peritoró
+  zone: z_itapecuru_e_cocais
+  municipality: peritoro
+  type: city
+  latitude: -4.37459
+  longitude: -44.3369
+  aliases:
+  - Peritoró
+  - peritoro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108454
+  regiao_planejamento: Codó
+- id: timbiras
+  name: Timbiras
+  zone: z_itapecuru_e_cocais
+  municipality: timbiras
+  type: city
+  latitude: -4.25597
+  longitude: -43.932
+  aliases:
+  - Timbiras
+  - timbiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112100
+  regiao_planejamento: Codó
+- id: afonso_cunha
+  name: Afonso Cunha
+  zone: z_itapecuru_e_cocais
+  municipality: afonso_cunha
+  type: city
+  latitude: -4.13631
+  longitude: -43.3275
+  aliases:
+  - Afonso Cunha
+  - afonso cunha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100105
+  regiao_planejamento: Coelho Neto
+- id: aldeias_altas
+  name: Aldeias Altas
+  zone: z_itapecuru_e_cocais
+  municipality: aldeias_altas
+  type: city
+  latitude: -4.62621
+  longitude: -43.4689
+  aliases:
+  - Aldeias Altas
+  - aldeias altas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100303
+  regiao_planejamento: Coelho Neto
+- id: coelho_neto
+  name: Coelho Neto
+  zone: z_itapecuru_e_cocais
+  municipality: coelho_neto
+  type: city
+  latitude: -4.25245
+  longitude: -43.0108
+  aliases:
+  - Coelho Neto
+  - coelho neto
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103406
+  regiao_planejamento: Coelho Neto
+- id: duque_bacelar
+  name: Duque Bacelar
+  zone: z_itapecuru_e_cocais
+  municipality: duque_bacelar
+  type: city
+  latitude: -4.15002
+  longitude: -42.9477
+  aliases:
+  - Duque Bacelar
+  - duque bacelar
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103901
+  regiao_planejamento: Coelho Neto
+- id: buriti_bravo
+  name: Buriti Bravo
+  zone: z_itapecuru_e_cocais
+  municipality: buriti_bravo
+  type: city
+  latitude: -5.83239
+  longitude: -43.8353
+  aliases:
+  - Buriti Bravo
+  - buriti bravo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102309
+  regiao_planejamento: Caxias
+- id: matoes
+  name: Matões
+  zone: z_itapecuru_e_cocais
+  municipality: matoes
+  type: city
+  latitude: -5.51359
+  longitude: -43.2018
+  aliases:
+  - Matões
+  - matoes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106607
+  regiao_planejamento: Caxias
+- id: parnarama
+  name: Parnarama
+  zone: z_itapecuru_e_cocais
+  municipality: parnarama
+  type: city
+  latitude: -5.67365
+  longitude: -43.1011
+  aliases:
+  - Parnarama
+  - parnarama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107803
+  regiao_planejamento: Caxias
+- id: sao_joao_do_soter
+  name: São João do Soter
+  zone: z_itapecuru_e_cocais
+  municipality: sao_joao_do_soter
+  type: city
+  latitude: -5.10821
+  longitude: -43.8163
+  aliases:
+  - São João do Soter
+  - sao joao do soter
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111078
+  regiao_planejamento: Caxias
+- id: timon
+  name: Timon
+  zone: z_itapecuru_e_cocais
+  municipality: timon
+  type: city
+  latitude: -5.09769
+  longitude: -42.8329
+  aliases:
+  - Timon
+  - timon
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112209
+  regiao_planejamento: Caxias
+- id: barra_do_corda
+  name: Barra do Corda
+  zone: z_centro
+  municipality: barra_do_corda
+  type: city
+  latitude: -5.49682
+  longitude: -45.2485
+  aliases:
+  - Barra do Corda
+  - barra do corda
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2101608
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: dom_pedro
+  name: Dom Pedro
+  zone: z_centro
+  municipality: dom_pedro
+  type: city
+  latitude: -5.03518
+  longitude: -44.4409
+  aliases:
+  - Dom Pedro
+  - dom pedro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103802
+  regiao_planejamento: Presidente Dutra
+- id: fortuna
+  name: Fortuna
+  zone: z_centro
+  municipality: fortuna
+  type: city
+  latitude: -5.72792
+  longitude: -44.1565
+  aliases:
+  - Fortuna
+  - fortuna
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104206
+  regiao_planejamento: Presidente Dutra
+- id: goncalves_dias
+  name: Gonçalves Dias
+  zone: z_centro
+  municipality: goncalves_dias
+  type: city
+  latitude: -5.1475
+  longitude: -44.3013
+  aliases:
+  - Gonçalves Dias
+  - goncalves dias
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104404
+  regiao_planejamento: Presidente Dutra
+- id: governador_archer
+  name: Governador Archer
+  zone: z_centro
+  municipality: governador_archer
+  type: city
+  latitude: -5.02078
+  longitude: -44.2754
+  aliases:
+  - Governador Archer
+  - governador archer
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104503
+  regiao_planejamento: Presidente Dutra
+- id: governador_eugenio_barros
+  name: Governador Eugênio Barros
+  zone: z_centro
+  municipality: governador_eugenio_barros
+  type: city
+  latitude: -5.31897
+  longitude: -44.2469
+  aliases:
+  - Governador Eugênio Barros
+  - governador eugenio barros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104602
+  regiao_planejamento: Presidente Dutra
+- id: governador_luiz_rocha
+  name: Governador Luiz Rocha
+  zone: z_centro
+  municipality: governador_luiz_rocha
+  type: city
+  latitude: -5.47835
+  longitude: -44.0774
+  aliases:
+  - Governador Luiz Rocha
+  - governador luiz rocha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104628
+  regiao_planejamento: Presidente Dutra
+- id: graca_aranha
+  name: Graça Aranha
+  zone: z_centro
+  municipality: graca_aranha
+  type: city
+  latitude: -5.40547
+  longitude: -44.3358
+  aliases:
+  - Graça Aranha
+  - graca aranha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104701
+  regiao_planejamento: Presidente Dutra
+- id: presidente_dutra
+  name: Presidente Dutra
+  zone: z_centro
+  municipality: presidente_dutra
+  type: city
+  latitude: -5.2898
+  longitude: -44.495
+  aliases:
+  - Presidente Dutra
+  - presidente dutra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109106
+  regiao_planejamento: Presidente Dutra
+- id: sao_domingos_do_maranhao
+  name: São Domingos do Maranhão
+  zone: z_centro
+  municipality: sao_domingos_do_maranhao
+  type: city
+  latitude: -5.58095
+  longitude: -44.3822
+  aliases:
+  - São Domingos do Maranhão
+  - sao domingos do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110708
+  regiao_planejamento: Presidente Dutra
+- id: sao_jose_dos_basilios
+  name: São José dos Basílios
+  zone: z_centro
+  municipality: sao_jose_dos_basilios
+  type: city
+  latitude: -5.05493
+  longitude: -44.5809
+  aliases:
+  - São José dos Basílios
+  - sao jose dos basilios
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111250
+  regiao_planejamento: Presidente Dutra
+- id: senador_alexandre_costa
+  name: Senador Alexandre Costa
+  zone: z_centro
+  municipality: senador_alexandre_costa
+  type: city
+  latitude: -5.25096
+  longitude: -44.0533
+  aliases:
+  - Senador Alexandre Costa
+  - senador alexandre costa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111748
+  regiao_planejamento: Presidente Dutra
+- id: arame
+  name: Arame
+  zone: z_centro
+  municipality: arame
+  type: city
+  latitude: -4.88347
+  longitude: -46.0032
+  aliases:
+  - Arame
+  - arame
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100956
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: fernando_falcao
+  name: Fernando Falcão
+  zone: z_centro
+  municipality: fernando_falcao
+  type: city
+  latitude: -6.16207
+  longitude: -44.8979
+  aliases:
+  - Fernando Falcão
+  - fernando falcao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104081
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: formosa_da_serra_negra
+  name: Formosa da Serra Negra
+  zone: z_centro
+  municipality: formosa_da_serra_negra
+  type: city
+  latitude: -6.44017
+  longitude: -46.1916
+  aliases:
+  - Formosa da Serra Negra
+  - formosa da serra negra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104099
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: grajau
+  name: Grajaú
+  zone: z_centro
+  municipality: grajau
+  type: city
+  latitude: -5.81367
+  longitude: -46.1462
+  aliases:
+  - Grajaú
+  - grajau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104800
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: itaipava_do_grajau
+  name: Itaipava do Grajaú
+  zone: z_centro
+  municipality: itaipava_do_grajau
+  type: city
+  latitude: -5.14252
+  longitude: -45.7877
+  aliases:
+  - Itaipava do Grajaú
+  - itaipava do grajau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105351
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: jenipapo_dos_vieiras
+  name: Jenipapo dos Vieiras
+  zone: z_centro
+  municipality: jenipapo_dos_vieiras
+  type: city
+  latitude: -5.36237
+  longitude: -45.6356
+  aliases:
+  - Jenipapo dos Vieiras
+  - jenipapo dos vieiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105476
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: joselandia
+  name: Joselândia
+  zone: z_centro
+  municipality: joselandia
+  type: city
+  latitude: -4.98611
+  longitude: -44.6958
+  aliases:
+  - Joselândia
+  - joselandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105609
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: santa_filomena_do_maranhao
+  name: Santa Filomena do Maranhão
+  zone: z_centro
+  municipality: santa_filomena_do_maranhao
+  type: city
+  latitude: -5.49671
+  longitude: -44.5638
+  aliases:
+  - Santa Filomena do Maranhão
+  - santa filomena do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109759
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: sitio_novo
+  name: Sítio Novo
+  zone: z_centro
+  municipality: sitio_novo
+  type: city
+  latitude: -5.87601
+  longitude: -46.7033
+  aliases:
+  - Sítio Novo
+  - sitio novo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111805
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: tuntum
+  name: Tuntum
+  zone: z_centro
+  municipality: tuntum
+  type: city
+  latitude: -5.25476
+  longitude: -44.6444
+  aliases:
+  - Tuntum
+  - tuntum
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112308
+  regiao_planejamento: Alto Mearim e Grajaú
+- id: imperatriz
+  name: Imperatriz
+  zone: z_regiao_tocantina
+  municipality: imperatriz
+  type: city
+  latitude: -5.51847
+  longitude: -47.4777
+  aliases:
+  - Imperatriz
+  - imperatriz
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2105302
+  regiao_planejamento: Imperatriz
+- id: acailandia
+  name: Açailândia
+  zone: z_regiao_tocantina
+  municipality: acailandia
+  type: city
+  latitude: -4.94714
+  longitude: -47.5004
+  aliases:
+  - Açailândia
+  - acailandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100055
+  regiao_planejamento: Imperatriz
+- id: amarante_do_maranhao
+  name: Amarante do Maranhão
+  zone: z_regiao_tocantina
+  municipality: amarante_do_maranhao
+  type: city
+  latitude: -5.56913
+  longitude: -46.7473
+  aliases:
+  - Amarante do Maranhão
+  - amarante do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100600
+  regiao_planejamento: Imperatriz
+- id: buritirana
+  name: Buritirana
+  zone: z_regiao_tocantina
+  municipality: buritirana
+  type: city
+  latitude: -5.59823
+  longitude: -47.0131
+  aliases:
+  - Buritirana
+  - buritirana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102358
+  regiao_planejamento: Imperatriz
+- id: cidelandia
+  name: Cidelândia
+  zone: z_regiao_tocantina
+  municipality: cidelandia
+  type: city
+  latitude: -5.17465
+  longitude: -47.7781
+  aliases:
+  - Cidelândia
+  - cidelandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103257
+  regiao_planejamento: Imperatriz
+- id: davinopolis
+  name: Davinópolis
+  zone: z_regiao_tocantina
+  municipality: davinopolis
+  type: city
+  latitude: -5.54637
+  longitude: -47.4217
+  aliases:
+  - Davinópolis
+  - davinopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2103752
+  regiao_planejamento: Imperatriz
+- id: ribeiraozinho_do_maranhao
+  name: Ribeirãozinho do Maranhão
+  zone: z_regiao_tocantina
+  municipality: ribeiraozinho_do_maranhao
+  type: city
+  latitude: -5.74973
+  longitude: -47.3646
+  aliases:
+  - Ribeirãozinho do Maranhão
+  - ribeiraozinho do maranhao
+  - Governador Edison Lobão
+  - governador edison lobao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104552
+  regiao_planejamento: Imperatriz
+- id: itinga_do_maranhao
+  name: Itinga do Maranhão
+  zone: z_regiao_tocantina
+  municipality: itinga_do_maranhao
+  type: city
+  latitude: -4.45293
+  longitude: -47.5235
+  aliases:
+  - Itinga do Maranhão
+  - itinga do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105427
+  regiao_planejamento: Imperatriz
+- id: joao_lisboa
+  name: João Lisboa
+  zone: z_regiao_tocantina
+  municipality: joao_lisboa
+  type: city
+  latitude: -5.44363
+  longitude: -47.4064
+  aliases:
+  - João Lisboa
+  - joao lisboa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105500
+  regiao_planejamento: Imperatriz
+- id: lajeado_novo
+  name: Lajeado Novo
+  zone: z_regiao_tocantina
+  municipality: lajeado_novo
+  type: city
+  latitude: -6.18539
+  longitude: -47.0293
+  aliases:
+  - Lajeado Novo
+  - lajeado novo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105989
+  regiao_planejamento: Imperatriz
+- id: montes_altos
+  name: Montes Altos
+  zone: z_regiao_tocantina
+  municipality: montes_altos
+  type: city
+  latitude: -5.83067
+  longitude: -47.0673
+  aliases:
+  - Montes Altos
+  - montes altos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107001
+  regiao_planejamento: Imperatriz
+- id: ribamar_fiquene
+  name: Ribamar Fiquene
+  zone: z_regiao_tocantina
+  municipality: ribamar_fiquene
+  type: city
+  latitude: -5.93067
+  longitude: -47.3888
+  aliases:
+  - Ribamar Fiquene
+  - ribamar fiquene
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109551
+  regiao_planejamento: Imperatriz
+- id: sao_francisco_do_brejao
+  name: São Francisco do Brejão
+  zone: z_regiao_tocantina
+  municipality: sao_francisco_do_brejao
+  type: city
+  latitude: -5.12584
+  longitude: -47.389
+  aliases:
+  - São Francisco do Brejão
+  - sao francisco do brejao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110856
+  regiao_planejamento: Imperatriz
+- id: sao_pedro_da_agua_branca
+  name: São Pedro da Água Branca
+  zone: z_regiao_tocantina
+  municipality: sao_pedro_da_agua_branca
+  type: city
+  latitude: -5.08472
+  longitude: -48.4291
+  aliases:
+  - São Pedro da Água Branca
+  - sao pedro da agua branca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111532
+  regiao_planejamento: Imperatriz
+- id: senador_la_rocque
+  name: Senador La Rocque
+  zone: z_regiao_tocantina
+  municipality: senador_la_rocque
+  type: city
+  latitude: -5.4461
+  longitude: -47.2959
+  aliases:
+  - Senador La Rocque
+  - senador la rocque
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111763
+  regiao_planejamento: Imperatriz
+- id: vila_nova_dos_martirios
+  name: Vila Nova dos Martírios
+  zone: z_regiao_tocantina
+  municipality: vila_nova_dos_martirios
+  type: city
+  latitude: -5.18889
+  longitude: -48.1336
+  aliases:
+  - Vila Nova dos Martírios
+  - vila nova dos martirios
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112852
+  regiao_planejamento: Imperatriz
+- id: campestre_do_maranhao
+  name: Campestre do Maranhão
+  zone: z_regiao_tocantina
+  municipality: campestre_do_maranhao
+  type: city
+  latitude: -6.17075
+  longitude: -47.3625
+  aliases:
+  - Campestre do Maranhão
+  - campestre do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102556
+  regiao_planejamento: Porto Franco
+- id: carolina
+  name: Carolina
+  zone: z_regiao_tocantina
+  municipality: carolina
+  type: city
+  latitude: -7.33584
+  longitude: -47.4634
+  aliases:
+  - Carolina
+  - carolina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2102804
+  regiao_planejamento: Porto Franco
+- id: estreito
+  name: Estreito
+  zone: z_regiao_tocantina
+  municipality: estreito
+  type: city
+  latitude: -6.56077
+  longitude: -47.4431
+  aliases:
+  - Estreito
+  - estreito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104057
+  regiao_planejamento: Porto Franco
+- id: porto_franco
+  name: Porto Franco
+  zone: z_regiao_tocantina
+  municipality: porto_franco
+  type: city
+  latitude: -6.34149
+  longitude: -47.3962
+  aliases:
+  - Porto Franco
+  - porto franco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109007
+  regiao_planejamento: Porto Franco
+- id: sao_joao_do_paraiso
+  name: São João do Paraíso
+  zone: z_regiao_tocantina
+  municipality: sao_joao_do_paraiso
+  type: city
+  latitude: -6.45634
+  longitude: -47.0594
+  aliases:
+  - São João do Paraíso
+  - sao joao do paraiso
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111052
+  regiao_planejamento: Porto Franco
+- id: sao_pedro_dos_crentes
+  name: São Pedro dos Crentes
+  zone: z_regiao_tocantina
+  municipality: sao_pedro_dos_crentes
+  type: city
+  latitude: -6.82389
+  longitude: -46.5319
+  aliases:
+  - São Pedro dos Crentes
+  - sao pedro dos crentes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111573
+  regiao_planejamento: Porto Franco
+- id: colinas
+  name: Colinas
+  zone: z_sertao
+  municipality: colinas
+  type: city
+  latitude: -6.03199
+  longitude: -44.2543
+  aliases:
+  - Colinas
+  - colinas
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2103505
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: barao_de_grajau
+  name: Barão de Grajaú
+  zone: z_sertao
+  municipality: barao_de_grajau
+  type: city
+  latitude: -6.74463
+  longitude: -43.0261
+  aliases:
+  - Barão de Grajaú
+  - barao de grajau
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101509
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: jatoba
+  name: Jatobá
+  zone: z_sertao
+  municipality: jatoba
+  type: city
+  latitude: -5.82282
+  longitude: -44.2153
+  aliases:
+  - Jatobá
+  - jatoba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105450
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: lagoa_do_mato
+  name: Lagoa do Mato
+  zone: z_sertao
+  municipality: lagoa_do_mato
+  type: city
+  latitude: -6.05023
+  longitude: -43.5333
+  aliases:
+  - Lagoa do Mato
+  - lagoa do mato
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2105922
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: mirador
+  name: Mirador
+  zone: z_sertao
+  municipality: mirador
+  type: city
+  latitude: -6.37454
+  longitude: -44.3683
+  aliases:
+  - Mirador
+  - mirador
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106706
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: nova_iorque
+  name: Nova Iorque
+  zone: z_sertao
+  municipality: nova_iorque
+  type: city
+  latitude: -6.73047
+  longitude: -44.0471
+  aliases:
+  - Nova Iorque
+  - nova iorque
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107308
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: paraibano
+  name: Paraibano
+  zone: z_sertao
+  municipality: paraibano
+  type: city
+  latitude: -6.4264
+  longitude: -43.9792
+  aliases:
+  - Paraibano
+  - paraibano
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107704
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: passagem_franca
+  name: Passagem Franca
+  zone: z_sertao
+  municipality: passagem_franca
+  type: city
+  latitude: -6.17745
+  longitude: -43.7755
+  aliases:
+  - Passagem Franca
+  - passagem franca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107902
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: pastos_bons
+  name: Pastos Bons
+  zone: z_sertao
+  municipality: pastos_bons
+  type: city
+  latitude: -6.60296
+  longitude: -44.0745
+  aliases:
+  - Pastos Bons
+  - pastos bons
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2108009
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: sao_francisco_do_maranhao
+  name: São Francisco do Maranhão
+  zone: z_sertao
+  municipality: sao_francisco_do_maranhao
+  type: city
+  latitude: -6.25159
+  longitude: -42.8668
+  aliases:
+  - São Francisco do Maranhão
+  - sao francisco do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110906
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: sao_joao_dos_patos
+  name: São João dos Patos
+  zone: z_sertao
+  municipality: sao_joao_dos_patos
+  type: city
+  latitude: -6.4934
+  longitude: -43.7036
+  aliases:
+  - São João dos Patos
+  - sao joao dos patos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111102
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: sucupira_do_norte
+  name: Sucupira do Norte
+  zone: z_sertao
+  municipality: sucupira_do_norte
+  type: city
+  latitude: -6.47839
+  longitude: -44.1919
+  aliases:
+  - Sucupira do Norte
+  - sucupira do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111904
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: sucupira_do_riachao
+  name: Sucupira do Riachão
+  zone: z_sertao
+  municipality: sucupira_do_riachao
+  type: city
+  latitude: -6.40858
+  longitude: -43.5455
+  aliases:
+  - Sucupira do Riachão
+  - sucupira do riachao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111953
+  regiao_planejamento: Chapadas do Alto Itapecuru
+- id: balsas
+  name: Balsas
+  zone: z_sul
+  municipality: balsas
+  type: city
+  latitude: -7.53214
+  longitude: -46.0372
+  aliases:
+  - Balsas
+  - balsas
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2101400
+  regiao_planejamento: Gerais de Balsas
+- id: alto_parnaiba
+  name: Alto Parnaíba
+  zone: z_sul
+  municipality: alto_parnaiba
+  type: city
+  latitude: -9.10273
+  longitude: -45.9303
+  aliases:
+  - Alto Parnaíba
+  - alto parnaiba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2100501
+  regiao_planejamento: Gerais de Balsas
+- id: feira_nova_do_maranhao
+  name: Feira Nova do Maranhão
+  zone: z_sul
+  municipality: feira_nova_do_maranhao
+  type: city
+  latitude: -6.96508
+  longitude: -46.6786
+  aliases:
+  - Feira Nova do Maranhão
+  - feira nova do maranhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104073
+  regiao_planejamento: Gerais de Balsas
+- id: riachao
+  name: Riachão
+  zone: z_sul
+  municipality: riachao
+  type: city
+  latitude: -7.35819
+  longitude: -46.6225
+  aliases:
+  - Riachão
+  - riachao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109502
+  regiao_planejamento: Gerais de Balsas
+- id: tasso_fragoso
+  name: Tasso Fragoso
+  zone: z_sul
+  municipality: tasso_fragoso
+  type: city
+  latitude: -8.4662
+  longitude: -45.7536
+  aliases:
+  - Tasso Fragoso
+  - tasso fragoso
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2112001
+  regiao_planejamento: Gerais de Balsas
+- id: benedito_leite
+  name: Benedito Leite
+  zone: z_sul
+  municipality: benedito_leite
+  type: city
+  latitude: -7.21037
+  longitude: -44.5577
+  aliases:
+  - Benedito Leite
+  - benedito leite
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2101806
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: fortaleza_dos_nogueiras
+  name: Fortaleza dos Nogueiras
+  zone: z_sul
+  municipality: fortaleza_dos_nogueiras
+  type: city
+  latitude: -6.95983
+  longitude: -46.1749
+  aliases:
+  - Fortaleza dos Nogueiras
+  - fortaleza dos nogueiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2104107
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: loreto
+  name: Loreto
+  zone: z_sul
+  municipality: loreto
+  type: city
+  latitude: -7.08111
+  longitude: -45.1451
+  aliases:
+  - Loreto
+  - loreto
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2106102
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: nova_colinas
+  name: Nova Colinas
+  zone: z_sul
+  municipality: nova_colinas
+  type: city
+  latitude: -7.12263
+  longitude: -46.2607
+  aliases:
+  - Nova Colinas
+  - nova colinas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2107258
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: sambaiba
+  name: Sambaíba
+  zone: z_sul
+  municipality: sambaiba
+  type: city
+  latitude: -7.13447
+  longitude: -45.3515
+  aliases:
+  - Sambaíba
+  - sambaiba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2109700
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: sao_domingos_do_azeitao
+  name: São Domingos do Azeitão
+  zone: z_sul
+  municipality: sao_domingos_do_azeitao
+  type: city
+  latitude: -6.81471
+  longitude: -44.6509
+  aliases:
+  - São Domingos do Azeitão
+  - sao domingos do azeitao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110658
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: sao_felix_de_balsas
+  name: São Félix de Balsas
+  zone: z_sul
+  municipality: sao_felix_de_balsas
+  type: city
+  latitude: -7.07535
+  longitude: -44.8092
+  aliases:
+  - São Félix de Balsas
+  - sao felix de balsas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2110807
+  regiao_planejamento: Chapadas das Mangabeiras
+- id: sao_raimundo_das_mangabeiras
+  name: São Raimundo das Mangabeiras
+  zone: z_sul
+  municipality: sao_raimundo_das_mangabeiras
+  type: city
+  latitude: -7.02183
+  longitude: -45.4809
+  aliases:
+  - São Raimundo das Mangabeiras
+  - sao raimundo das mangabeiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2111607
+  regiao_planejamento: Chapadas das Mangabeiras
+points_of_interest: {}

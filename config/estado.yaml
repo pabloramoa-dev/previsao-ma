@@ -1,0 +1,715 @@
+versao: 1
+uf: MA
+nome: Maranhão
+curto: Maranhão
+artigo: o
+regiao_id: estado_ma
+marca: PREVISÃO MARANHÃO
+marca_falada: Previsão Maranhão
+handle: previsaoma
+slogan: O tempo no Maranhão, dos Lençóis a Balsas.
+repo: pabloramoa-dev/previsao-ma
+fuso_utc: -3
+timezone: America/Fortaleza
+recorte:
+  lat_min: -10.4
+  lat_max: -0.9
+  lon_min: -48.9
+  lon_max: -41.7
+litoral: true
+cenario: maranhao
+ticker: MARANHÃO
+titulos:
+  antes_de_sair: MARANHÃO ANTES DE SAIR
+  amanha_no_estado: AMANHÃ NO MARANHÃO
+apresentadores:
+  bira:
+    cargo: TEMPO NO MARANHÃO
+  bia:
+    cargo: O TEMPO DE AMANHÃ · MA
+hashtags:
+  padrao: ''
+  antes_de_sair: ''
+  chove_onde: ''
+  fim_de_semana: ''
+  vai_dar_praia: ''
+  vai_ao_jogo: ''
+  amanha_no_estado: ''
+legenda:
+  abrangencia: no Maranhão
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande São Luís
+  ids:
+  - sao_luis
+  - paco_do_lumiar
+  - raposa
+  - sao_jose_de_ribamar
+  zonas:
+  - z_grande_sao_luis
+- rotulo: Lençóis e Munim
+  ids:
+  - barreirinhas
+  - humberto_de_campos
+  - paulino_neves
+  - primeira_cruz
+  - santo_amaro_do_maranhao
+  - tutoia
+  - axixa
+  - bacabeira
+  - cachoeira_grande
+  - icatu
+  - morros
+  - presidente_juscelino
+  - rosario
+  - santa_rita
+  zonas:
+  - z_lencois_e_munim
+- rotulo: Baixada
+  ids:
+  - pinheiro
+  - anajatuba
+  - arari
+  - bela_vista_do_maranhao
+  - cajari
+  - conceicao_do_lago_acu
+  - igarape_do_meio
+  - matinha
+  - moncao
+  - olinda_nova_do_maranhao
+  - palmeirandia
+  - pedro_do_rosario
+  - penalva
+  - peri_mirim
+  - presidente_sarney
+  - santa_helena
+  - sao_bento
+  - sao_joao_batista
+  - sao_vicente_ferrer
+  - viana
+  - vitoria_do_mearim
+  zonas:
+  - z_baixada
+- rotulo: Litoral Ocidental
+  ids:
+  - cururupu
+  - alcantara
+  - apicum_acu
+  - bacuri
+  - bacurituba
+  - bequimao
+  - cajapio
+  - cedral
+  - central_do_maranhao
+  - guimaraes
+  - mirinzal
+  - porto_rico_do_maranhao
+  - serrano_do_maranhao
+  zonas:
+  - z_litoral_ocidental
+- rotulo: Gurupi
+  ids:
+  - turiacu
+  - amapa_do_maranhao
+  - boa_vista_do_gurupi
+  - candido_mendes
+  - carutapera
+  - centro_do_guilherme
+  - centro_novo_do_maranhao
+  - godofredo_viana
+  - governador_nunes_freire
+  - junco_do_maranhao
+  - luis_domingues
+  - maracacume
+  - maranhaozinho
+  - turilandia
+  zonas:
+  - z_gurupi
+- rotulo: Pindaré
+  ids:
+  - santa_ines
+  - altamira_do_maranhao
+  - alto_alegre_do_pindare
+  - araguana
+  - bom_jardim
+  - bom_jesus_das_selvas
+  - brejo_de_areia
+  - buriticupu
+  - governador_newton_bello
+  - lago_da_pedra
+  - lagoa_grande_do_maranhao
+  - maraja_do_sena
+  - nova_olinda_do_maranhao
+  - paulo_ramos
+  - pindare_mirim
+  - presidente_medici
+  - santa_luzia
+  - santa_luzia_do_parua
+  - sao_joao_do_caru
+  - tufilandia
+  - vitorino_freire
+  - ze_doca
+  zonas:
+  - z_pindare
+- rotulo: Baixo Parnaíba
+  ids:
+  - chapadinha
+  - agua_doce_do_maranhao
+  - araioses
+  - magalhaes_de_almeida
+  - santa_quiteria_do_maranhao
+  - santana_do_maranhao
+  - sao_bernardo
+  - anapurus
+  - belagua
+  - brejo
+  - buriti
+  - mata_roma
+  - milagres_do_maranhao
+  - sao_benedito_do_rio_preto
+  - urbano_santos
+  zonas:
+  - z_baixo_parnaiba
+- rotulo: Mearim
+  ids:
+  - bacabal
+  - bernardo_do_mearim
+  - bom_lugar
+  - esperantinopolis
+  - igarape_grande
+  - lago_do_junco
+  - lago_verde
+  - lago_dos_rodrigues
+  - lima_campos
+  - olho_d_agua_das_cunhas
+  - pedreiras
+  - pio_xii
+  - pocao_de_pedras
+  - santo_antonio_dos_lopes
+  - sao_luis_gonzaga_do_maranhao
+  - sao_mateus_do_maranhao
+  - sao_raimundo_do_doca_bezerra
+  - sao_roberto
+  - satubinha
+  - trizidela_do_vale
+  zonas:
+  - z_mearim
+- rotulo: Itapecuru e Cocais
+  ids:
+  - caxias
+  - cantanhede
+  - itapecuru_mirim
+  - matoes_do_norte
+  - miranda_do_norte
+  - nina_rodrigues
+  - pirapemas
+  - presidente_vargas
+  - vargem_grande
+  - alto_alegre_do_maranhao
+  - capinzal_do_norte
+  - codo
+  - coroata
+  - peritoro
+  - timbiras
+  - afonso_cunha
+  - aldeias_altas
+  - coelho_neto
+  - duque_bacelar
+  - buriti_bravo
+  - matoes
+  - parnarama
+  - sao_joao_do_soter
+  - timon
+  zonas:
+  - z_itapecuru_e_cocais
+- rotulo: Centro
+  ids:
+  - barra_do_corda
+  - dom_pedro
+  - fortuna
+  - goncalves_dias
+  - governador_archer
+  - governador_eugenio_barros
+  - governador_luiz_rocha
+  - graca_aranha
+  - presidente_dutra
+  - sao_domingos_do_maranhao
+  - sao_jose_dos_basilios
+  - senador_alexandre_costa
+  - arame
+  - fernando_falcao
+  - formosa_da_serra_negra
+  - grajau
+  - itaipava_do_grajau
+  - jenipapo_dos_vieiras
+  - joselandia
+  - santa_filomena_do_maranhao
+  - sitio_novo
+  - tuntum
+  zonas:
+  - z_centro
+- rotulo: Região Tocantina
+  ids:
+  - imperatriz
+  - acailandia
+  - amarante_do_maranhao
+  - buritirana
+  - cidelandia
+  - davinopolis
+  - ribeiraozinho_do_maranhao
+  - itinga_do_maranhao
+  - joao_lisboa
+  - lajeado_novo
+  - montes_altos
+  - ribamar_fiquene
+  - sao_francisco_do_brejao
+  - sao_pedro_da_agua_branca
+  - senador_la_rocque
+  - vila_nova_dos_martirios
+  - campestre_do_maranhao
+  - carolina
+  - estreito
+  - porto_franco
+  - sao_joao_do_paraiso
+  - sao_pedro_dos_crentes
+  zonas:
+  - z_regiao_tocantina
+- rotulo: Sertão
+  ids:
+  - colinas
+  - barao_de_grajau
+  - jatoba
+  - lagoa_do_mato
+  - mirador
+  - nova_iorque
+  - paraibano
+  - passagem_franca
+  - pastos_bons
+  - sao_francisco_do_maranhao
+  - sao_joao_dos_patos
+  - sucupira_do_norte
+  - sucupira_do_riachao
+  zonas:
+  - z_sertao
+- rotulo: Sul
+  ids:
+  - balsas
+  - alto_parnaiba
+  - feira_nova_do_maranhao
+  - riachao
+  - tasso_fragoso
+  - benedito_leite
+  - fortaleza_dos_nogueiras
+  - loreto
+  - nova_colinas
+  - sambaiba
+  - sao_domingos_do_azeitao
+  - sao_felix_de_balsas
+  - sao_raimundo_das_mangabeiras
+  zonas:
+  - z_sul
+falado: {}
+preposicoes:
+  na:
+  - Grande São Luís
+  - Baixada
+  - Região Tocantina
+  'no':
+  - Litoral Ocidental
+  - Gurupi
+  - Pindaré
+  - Baixo Parnaíba
+  - Mearim
+  - Itapecuru e Cocais
+  - Centro
+  - Sertão
+  - Sul
+  nas: []
+  nos:
+  - Lençóis e Munim
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Grande São Luís
+  microrregioes_ibge:
+  - Aglomeração Urbana de São Luís
+  ids:
+  - sao_luis
+  - paco_do_lumiar
+  - raposa
+  - sao_jose_de_ribamar
+  atencao_editorial: Chuva forte com maré alta; amplitude de maré muito grande; vento
+    na baía e no ferry para o Cujupe.
+- nome: Lençóis e Munim
+  microrregioes_ibge:
+  - Lençóis Maranhenses
+  - Rosário
+  ids:
+  - barreirinhas
+  - humberto_de_campos
+  - paulino_neves
+  - primeira_cruz
+  - santo_amaro_do_maranhao
+  - tutoia
+  - axixa
+  - bacabeira
+  - cachoeira_grande
+  - icatu
+  - morros
+  - presidente_juscelino
+  - rosario
+  - santa_rita
+  atencao_editorial: Lagoas enchem na época chuvosa; vento forte e areia no segundo
+    semestre.
+- nome: Baixada
+  microrregioes_ibge:
+  - Baixada Maranhense
+  ids:
+  - pinheiro
+  - anajatuba
+  - arari
+  - bela_vista_do_maranhao
+  - cajari
+  - conceicao_do_lago_acu
+  - igarape_do_meio
+  - matinha
+  - moncao
+  - olinda_nova_do_maranhao
+  - palmeirandia
+  - pedro_do_rosario
+  - penalva
+  - peri_mirim
+  - presidente_sarney
+  - santa_helena
+  - sao_bento
+  - sao_joao_batista
+  - sao_vicente_ferrer
+  - viana
+  - vitoria_do_mearim
+  atencao_editorial: Campos alagados no primeiro semestre; seca dos campos e fogo
+    no segundo.
+- nome: Litoral Ocidental
+  microrregioes_ibge:
+  - Litoral Ocidental Maranhense
+  ids:
+  - cururupu
+  - alcantara
+  - apicum_acu
+  - bacuri
+  - bacurituba
+  - bequimao
+  - cajapio
+  - cedral
+  - central_do_maranhao
+  - guimaraes
+  - mirinzal
+  - porto_rico_do_maranhao
+  - serrano_do_maranhao
+  atencao_editorial: 'Reentrâncias: maré, vento e travessia de barco; chuva volumosa.'
+- nome: Gurupi
+  microrregioes_ibge:
+  - Gurupi
+  ids:
+  - turiacu
+  - amapa_do_maranhao
+  - boa_vista_do_gurupi
+  - candido_mendes
+  - carutapera
+  - centro_do_guilherme
+  - centro_novo_do_maranhao
+  - godofredo_viana
+  - governador_nunes_freire
+  - junco_do_maranhao
+  - luis_domingues
+  - maracacume
+  - maranhaozinho
+  - turilandia
+  atencao_editorial: Uma das áreas mais chuvosas do estado; fogo na estiagem.
+- nome: Pindaré
+  microrregioes_ibge:
+  - Pindaré
+  ids:
+  - santa_ines
+  - altamira_do_maranhao
+  - alto_alegre_do_pindare
+  - araguana
+  - bom_jardim
+  - bom_jesus_das_selvas
+  - brejo_de_areia
+  - buriticupu
+  - governador_newton_bello
+  - lago_da_pedra
+  - lagoa_grande_do_maranhao
+  - maraja_do_sena
+  - nova_olinda_do_maranhao
+  - paulo_ramos
+  - pindare_mirim
+  - presidente_medici
+  - santa_luzia
+  - santa_luzia_do_parua
+  - sao_joao_do_caru
+  - tufilandia
+  - vitorino_freire
+  - ze_doca
+  atencao_editorial: Cheia do rio Pindaré na época chuvosa.
+- nome: Baixo Parnaíba
+  microrregioes_ibge:
+  - Baixo Parnaíba Maranhense
+  - Chapadinha
+  ids:
+  - chapadinha
+  - agua_doce_do_maranhao
+  - araioses
+  - magalhaes_de_almeida
+  - santa_quiteria_do_maranhao
+  - santana_do_maranhao
+  - sao_bernardo
+  - anapurus
+  - belagua
+  - brejo
+  - buriti
+  - mata_roma
+  - milagres_do_maranhao
+  - sao_benedito_do_rio_preto
+  - urbano_santos
+  atencao_editorial: Chuva concentrada de janeiro a maio; vento no delta.
+- nome: Mearim
+  microrregioes_ibge:
+  - Médio Mearim
+  ids:
+  - bacabal
+  - bernardo_do_mearim
+  - bom_lugar
+  - esperantinopolis
+  - igarape_grande
+  - lago_do_junco
+  - lago_verde
+  - lago_dos_rodrigues
+  - lima_campos
+  - olho_d_agua_das_cunhas
+  - pedreiras
+  - pio_xii
+  - pocao_de_pedras
+  - santo_antonio_dos_lopes
+  - sao_luis_gonzaga_do_maranhao
+  - sao_mateus_do_maranhao
+  - sao_raimundo_do_doca_bezerra
+  - sao_roberto
+  - satubinha
+  - trizidela_do_vale
+  atencao_editorial: Cheia do Mearim em Pedreiras, Trizidela do Vale e Bacabal.
+- nome: Itapecuru e Cocais
+  microrregioes_ibge:
+  - Itapecuru Mirim
+  - Codó
+  - Coelho Neto
+  - Caxias
+  ids:
+  - caxias
+  - cantanhede
+  - itapecuru_mirim
+  - matoes_do_norte
+  - miranda_do_norte
+  - nina_rodrigues
+  - pirapemas
+  - presidente_vargas
+  - vargem_grande
+  - alto_alegre_do_maranhao
+  - capinzal_do_norte
+  - codo
+  - coroata
+  - peritoro
+  - timbiras
+  - afonso_cunha
+  - aldeias_altas
+  - coelho_neto
+  - duque_bacelar
+  - buriti_bravo
+  - matoes
+  - parnarama
+  - sao_joao_do_soter
+  - timon
+  atencao_editorial: Cheia do Itapecuru na época chuvosa; calor forte de agosto a
+    novembro.
+- nome: Centro
+  microrregioes_ibge:
+  - Presidente Dutra
+  - Alto Mearim e Grajaú
+  ids:
+  - barra_do_corda
+  - dom_pedro
+  - fortuna
+  - goncalves_dias
+  - governador_archer
+  - governador_eugenio_barros
+  - governador_luiz_rocha
+  - graca_aranha
+  - presidente_dutra
+  - sao_domingos_do_maranhao
+  - sao_jose_dos_basilios
+  - senador_alexandre_costa
+  - arame
+  - fernando_falcao
+  - formosa_da_serra_negra
+  - grajau
+  - itaipava_do_grajau
+  - jenipapo_dos_vieiras
+  - joselandia
+  - santa_filomena_do_maranhao
+  - sitio_novo
+  - tuntum
+  atencao_editorial: 'Cabeceira do Mearim e do Grajaú: enxurrada na época chuvosa;
+    fogo na estiagem.'
+- nome: Região Tocantina
+  microrregioes_ibge:
+  - Imperatriz
+  - Porto Franco
+  ids:
+  - imperatriz
+  - acailandia
+  - amarante_do_maranhao
+  - buritirana
+  - cidelandia
+  - davinopolis
+  - ribeiraozinho_do_maranhao
+  - itinga_do_maranhao
+  - joao_lisboa
+  - lajeado_novo
+  - montes_altos
+  - ribamar_fiquene
+  - sao_francisco_do_brejao
+  - sao_pedro_da_agua_branca
+  - senador_la_rocque
+  - vila_nova_dos_martirios
+  - campestre_do_maranhao
+  - carolina
+  - estreito
+  - porto_franco
+  - sao_joao_do_paraiso
+  - sao_pedro_dos_crentes
+  atencao_editorial: Nível do rio Tocantins de dezembro a abril; ar seco e fumaça
+    de julho a setembro.
+- nome: Sertão
+  microrregioes_ibge:
+  - Chapadas do Alto Itapecuru
+  ids:
+  - colinas
+  - barao_de_grajau
+  - jatoba
+  - lagoa_do_mato
+  - mirador
+  - nova_iorque
+  - paraibano
+  - passagem_franca
+  - pastos_bons
+  - sao_francisco_do_maranhao
+  - sao_joao_dos_patos
+  - sucupira_do_norte
+  - sucupira_do_riachao
+  atencao_editorial: 'Alto Itapecuru: cheia rápida em Mirador e Colinas; estiagem
+    e calor.'
+- nome: Sul
+  microrregioes_ibge:
+  - Gerais de Balsas
+  - Chapadas das Mangabeiras
+  ids:
+  - balsas
+  - alto_parnaiba
+  - feira_nova_do_maranhao
+  - riachao
+  - tasso_fragoso
+  - benedito_leite
+  - fortaleza_dos_nogueiras
+  - loreto
+  - nova_colinas
+  - sambaiba
+  - sao_domingos_do_azeitao
+  - sao_felix_de_balsas
+  - sao_raimundo_das_mangabeiras
+  atencao_editorial: 'Cerrado: chuva começa em outubro ou novembro; ar seco e queimadas
+    de maio a setembro.'
+regioes_editoriais:
+- nome: Grande São Luís
+  territorios:
+  - Grande São Luís
+- nome: Lençóis e Munim
+  territorios:
+  - Lençóis e Munim
+- nome: Baixada
+  territorios:
+  - Baixada
+- nome: Litoral Ocidental
+  territorios:
+  - Litoral Ocidental
+- nome: Gurupi
+  territorios:
+  - Gurupi
+- nome: Pindaré
+  territorios:
+  - Pindaré
+- nome: Baixo Parnaíba
+  territorios:
+  - Baixo Parnaíba
+- nome: Mearim
+  territorios:
+  - Mearim
+- nome: Itapecuru e Cocais
+  territorios:
+  - Itapecuru e Cocais
+- nome: Centro
+  territorios:
+  - Centro
+- nome: Região Tocantina
+  territorios:
+  - Região Tocantina
+- nome: Sertão
+  territorios:
+  - Sertão
+- nome: Sul
+  territorios:
+  - Sul
+# true: os dois grupos trocam de turno a cada dia. Quem só vê o vídeo da manhã
+# (ou só o da noite) conhece as 13 regiões em dois dias, e cada dia tem todas.
+quadro_alternado: true
+quadro_por_turno:
+  manha:
+  - Grande São Luís
+  - Lençóis e Munim
+  - Baixada
+  - Litoral Ocidental
+  - Gurupi
+  - Pindaré
+  - Baixo Parnaíba
+  noite:
+  - Grande São Luís
+  - Mearim
+  - Itapecuru e Cocais
+  - Centro
+  - Região Tocantina
+  - Sertão
+  - Sul
+rodizio_persistente: true
+destaques:
+  sao_luis: 2
+  sao_jose_de_ribamar: 4
+  paco_do_lumiar: 5
+  imperatriz: 3
+  caxias: 4
+  timon: 4
+  codo: 5
+  acailandia: 5
+  bacabal: 4
+  balsas: 3
+  santa_ines: 4
+  pinheiro: 4
+  barra_do_corda: 5
+  chapadinha: 5
+  barreirinhas: 4
+  presidente_dutra: 6
+  pedreiras: 6
+  grajau: 6
+  colinas: 5
+  cururupu: 5
+duracao_max_s: 120

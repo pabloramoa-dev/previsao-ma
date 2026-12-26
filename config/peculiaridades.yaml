@@ -1,0 +1,104 @@
+# Peculiaridades do tempo no Maranhão, por região. Uma por vídeo, no máximo.
+#
+# Cada frase só vai ao ar quando a ÉPOCA (meses) e os DADOS DO DIA combinam:
+#   regioes      onde procurar (rótulos do quadro); vazio = estado inteiro
+#   chuva_mm     volume mínimo do dia em alguma cidade da região
+#   seco         true = nenhuma cidade da região com 1 mm ou mais
+#   pico         [h1, h2] = a hora de maior chuva precisa cair nesse intervalo
+#   max_c        máxima mínima exigida em alguma cidade
+#   vento_kmh    vento médio (ou rajada) mínimo
+# {cidade} é a cidade da região que mais justifica a frase naquele dia.
+# As frases descrevem o costume da região: nunca anunciam maré, cheia ou
+# queimada como fato do dia, porque o canal não coleta esses dados.
+frases:
+- id: mare_sao_luis
+  meses: [1, 2, 3, 4, 5, 6]
+  regioes: [Grande São Luís]
+  chuva_mm: 20
+  fala: "Na Grande São Luís, chuva forte na hora da maré alta costuma alagar as ruas. Vale olhar a tábua de marés."
+- id: ferry_cujupe
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Grande São Luís]
+  vento_kmh: 30
+  fala: "Com vento na Baía de São Marcos, confirme o ferry para o Cujupe antes de sair."
+- id: litoral_ocidental_barco
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Litoral Ocidental]
+  vento_kmh: 30
+  fala: "No litoral ocidental, confira a maré e o vento antes de sair de barco."
+- id: lencois_enchendo
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Lençóis e Munim]
+  chuva_mm: 10
+  fala: "Nos Lençóis, é a época em que a chuva enche as lagoas entre as dunas."
+- id: lencois_lagoas
+  meses: [6, 7, 8]
+  regioes: [Lençóis e Munim]
+  seco: true
+  fala: "Nos Lençóis, é a época em que as lagoas costumam estar cheias."
+- id: lencois_vento
+  meses: [9, 10, 11, 12]
+  regioes: [Lençóis e Munim]
+  vento_kmh: 30
+  fala: "Nos Lençóis, com esse vento a areia incomoda: proteja os olhos no passeio."
+- id: baixada_campos
+  meses: [2, 3, 4, 5, 6]
+  regioes: [Baixada]
+  chuva_mm: 10
+  fala: "Na Baixada, é a época em que a água toma os campos e muda os caminhos."
+- id: baixada_seca
+  meses: [9, 10, 11, 12]
+  regioes: [Baixada]
+  seco: true
+  fala: "Na Baixada, é a época dos campos secos: não use fogo no terreno."
+- id: rio_mearim
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Mearim, Centro]
+  chuva_mm: 15
+  fala: "Quem mora na beira do Mearim, como em Pedreiras e Trizidela do Vale, deve acompanhar o nível do rio."
+- id: rio_pindare
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Pindaré]
+  chuva_mm: 15
+  fala: "No Vale do Pindaré, quem mora perto do rio deve acompanhar o nível da água."
+- id: rio_itapecuru
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Itapecuru e Cocais, Sertão]
+  chuva_mm: 15
+  fala: "Com chuva em {cidade}, quem mora na beira do Itapecuru deve acompanhar o nível do rio."
+- id: rio_tocantins
+  meses: [12, 1, 2, 3, 4]
+  regioes: [Região Tocantina]
+  chuva_mm: 15
+  fala: "Em Imperatriz e nas cidades da beira do Tocantins, é a época de acompanhar o nível do rio."
+- id: sul_volta_da_chuva
+  meses: [10, 11]
+  regioes: [Sul]
+  chuva_mm: 5
+  fala: "No sul do Maranhão, a chuva costuma voltar nesta época, antes do norte."
+- id: sul_ja_chove
+  meses: [12]
+  regioes: [Sul]
+  chuva_mm: 5
+  fala: "No sul do Maranhão, já é a época das chuvas. No norte, elas costumam ganhar força no começo do ano."
+- id: sul_seca
+  meses: [6, 7, 8, 9]
+  regioes: [Sul, Região Tocantina]
+  seco: true
+  max_c: 33
+  fala: "No sul do Maranhão, é a época da seca: não use fogo para limpar terreno."
+- id: leste_calor
+  meses: [9, 10, 11]
+  regioes: [Itapecuru e Cocais, Sertão]
+  max_c: 37
+  fala: "No leste do Maranhão, esta costuma ser a época mais quente do ano, e {cidade} sente."
+- id: inverno
+  meses: [1, 2, 3, 4, 5]
+  regioes: []
+  chuva_mm: 5
+  fala: "É o período chuvoso, que o maranhense chama de inverno."
+- id: estiagem
+  meses: [7, 8, 9, 10, 11]
+  regioes: []
+  max_c: 34
+  fala: "É a estiagem no Maranhão: menos chuva e mais risco de queimada."
