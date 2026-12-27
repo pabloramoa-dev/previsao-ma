@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T13:12:21-03:00",
+ "atualizado_em": "2026-12-27T18:01:15-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -19,16 +19,58 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "barreirinhas": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "centro_novo_do_maranhao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "chapadinha": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "colinas": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "cururupu": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "pedreiras": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "pinheiro": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "santa_ines": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "sao_jose_de_ribamar": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "sao_luis": {
