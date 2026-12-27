@@ -1,4 +1,48 @@
 {
- "versao": 1,
- "municipios": {}
+ "atualizado_em": "2026-12-27T13:12:21-03:00",
+ "municipios": {
+  "acailandia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "balsas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "barra_do_corda": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "colinas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "pedreiras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "sao_luis": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "timon": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  }
+ },
+ "versao": 1
 }
