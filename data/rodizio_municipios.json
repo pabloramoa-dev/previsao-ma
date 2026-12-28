@@ -1,10 +1,16 @@
 {
- "atualizado_em": "2026-12-28T06:01:07-03:00",
+ "atualizado_em": "2026-12-28T18:02:05-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "bacabal": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "bacabeira": {
@@ -43,6 +49,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "caxias": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "centro_novo_do_maranhao": {
    "origem": "reel",
    "turno": "noite",
@@ -73,10 +85,28 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "imperatriz": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "loreto": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "paco_do_lumiar": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "pastos_bons": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "pedreiras": {
@@ -89,6 +119,18 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "presidente_dutra": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "raposa": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "santa_ines": {
