@@ -1,10 +1,16 @@
 {
- "atualizado_em": "2026-12-27T18:01:15-03:00",
+ "atualizado_em": "2026-12-28T06:01:07-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "bacabeira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "balsas": {
@@ -22,6 +28,18 @@
   "barreirinhas": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "bequimao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "bom_jardim": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-28",
    "vezes": 1
   },
@@ -49,6 +67,18 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "igarape_do_meio": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "paco_do_lumiar": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "pedreiras": {
    "origem": "reel",
    "turno": "manha",
@@ -64,6 +94,12 @@
   "santa_ines": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "santana_do_maranhao": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-28",
    "vezes": 1
   },
@@ -83,6 +119,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "turilandia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   }
  },
