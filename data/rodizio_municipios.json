@@ -1,10 +1,16 @@
 {
- "atualizado_em": "2026-12-29T06:01:19-03:00",
+ "atualizado_em": "2026-12-29T18:01:53-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "arari": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "bacabal": {
@@ -49,10 +55,22 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "cachoeira_grande": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "caxias": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "central_do_maranhao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "centro_novo_do_maranhao": {
@@ -101,6 +119,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "junco_do_maranhao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "lagoa_do_mato": {
@@ -163,6 +187,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "santa_quiteria_do_maranhao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "santana_do_maranhao": {
    "origem": "reel",
    "turno": "manha",
@@ -175,11 +205,17 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "sao_joao_do_caru": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "sao_jose_de_ribamar": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "sao_luis": {
    "origem": "reel",
