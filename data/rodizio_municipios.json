@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:02:05-03:00",
+ "atualizado_em": "2026-12-29T06:01:19-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -67,6 +67,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "codo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "colinas": {
    "origem": "reel",
    "turno": "manha",
@@ -79,6 +85,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "grajau": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "igarape_do_meio": {
    "origem": "reel",
    "turno": "manha",
@@ -88,6 +100,18 @@
   "imperatriz": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "lagoa_do_mato": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "lajeado_novo": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-29",
    "vezes": 1
   },
@@ -145,6 +169,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "sao_domingos_do_azeitao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "sao_jose_de_ribamar": {
    "origem": "reel",
    "turno": "noite",
@@ -154,7 +184,13 @@
   "sao_luis": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-29",
+   "vezes": 2
+  },
+  "sao_roberto": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "timon": {
