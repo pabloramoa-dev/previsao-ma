@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:01:06-03:00",
+ "atualizado_em": "2026-12-30T18:01:11-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -27,9 +27,9 @@
   },
   "balsas": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "barra_do_corda": {
    "origem": "reel",
@@ -115,6 +115,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "duque_bacelar": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "grajau": {
    "origem": "reel",
    "turno": "manha",
@@ -131,6 +137,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "igarape_grande": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "imperatriz": {
@@ -175,6 +187,12 @@
    "ultima": "2026-12-30",
    "vezes": 2
   },
+  "passagem_franca": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "pastos_bons": {
    "origem": "reel",
    "turno": "noite",
@@ -197,6 +215,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "porto_franco": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "presidente_dutra": {
@@ -253,11 +277,17 @@
    "ultima": "2026-12-30",
    "vezes": 2
   },
+  "sao_jose_dos_basilios": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "sao_luis": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "sao_roberto": {
    "origem": "reel",
