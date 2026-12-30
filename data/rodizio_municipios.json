@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:01:53-03:00",
+ "atualizado_em": "2026-12-30T06:01:06-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -55,9 +55,21 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "bom_jesus_das_selvas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "cachoeira_grande": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "cajapio": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 1
   },
@@ -109,6 +121,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "icatu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "igarape_do_meio": {
    "origem": "reel",
    "turno": "manha",
@@ -145,11 +163,17 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "maracacume": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "paco_do_lumiar": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "pastos_bons": {
    "origem": "reel",
@@ -161,6 +185,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "penalva": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "pinheiro": {
@@ -197,6 +227,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "sao_bernardo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "sao_domingos_do_azeitao": {
