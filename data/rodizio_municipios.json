@@ -1,10 +1,16 @@
 {
- "atualizado_em": "2026-12-31T06:01:45-03:00",
+ "atualizado_em": "2026-12-31T18:01:14-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "agua_doce_do_maranhao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "arari": {
@@ -73,10 +79,22 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "carutapera": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "caxias": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "cedral": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "central_do_maranhao": {
@@ -193,11 +211,23 @@
    "ultima": "2026-12-30",
    "vezes": 1
   },
+  "morros": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "paco_do_lumiar": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-30",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 3
+  },
+  "palmeirandia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
   },
   "passagem_franca": {
    "origem": "reel",
@@ -330,6 +360,12 @@
    "turno": "manha",
    "ultima": "2026-12-31",
    "vezes": 2
+  },
+  "tufilandia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
   },
   "turilandia": {
    "origem": "reel",
