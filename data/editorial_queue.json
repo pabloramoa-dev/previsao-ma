@@ -10668,7 +10668,7 @@
     "created_at": "2026-12-30T17:16:15.502786-03:00",
     "expires_at": "2026-12-30T19:15:18-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -10726,7 +10726,7 @@
     "created_at": "2026-12-30T17:16:15.502786-03:00",
     "expires_at": "2026-12-30T19:15:18-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -11167,7 +11167,7 @@
     "created_at": "2026-12-30T17:16:15.502786-03:00",
     "expires_at": "2026-12-30T19:15:18-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -11266,6 +11266,1196 @@
     "dedupe_key": "c2a9d76433dba4b0bc27b1a802ba64bb1aa27f873d6e5161aba22a385e1a9c35",
     "created_at": "2026-12-30T17:16:15.502786-03:00",
     "expires_at": "2026-12-30T19:15:18-03:00",
+    "vetoes": [],
+    "status": "expired",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "fim_de_semana",
+    "topic": "fim_de_semana",
+    "location_ids": [
+      "bacabal",
+      "balsas",
+      "barra_do_corda",
+      "barreirinhas",
+      "caxias",
+      "chapadinha",
+      "colinas",
+      "cururupu",
+      "imperatriz",
+      "pinheiro",
+      "santa_ines",
+      "sao_luis",
+      "turiacu",
+      "araioses",
+      "bacuri",
+      "bom_lugar",
+      "cachoeira_grande",
+      "fortaleza_dos_nogueiras",
+      "governador_luiz_rocha",
+      "governador_nunes_freire",
+      "itapecuru_mirim",
+      "lagoa_do_mato",
+      "moncao",
+      "pocao_de_pedras",
+      "raposa",
+      "riachao",
+      "ribeiraozinho_do_maranhao",
+      "sucupira_do_riachao",
+      "timon"
+    ],
+    "facts": {
+      "bacabal": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "balsas": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barra_do_corda": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barreirinhas": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caxias": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "chapadinha": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "colinas": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cururupu": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "imperatriz": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pinheiro": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_ines": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_luis": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "turiacu": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "araioses": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bacuri": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bom_lugar": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cachoeira_grande": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza_dos_nogueiras": {
+        "max_c": 29,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_luiz_rocha": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_nunes_freire": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapecuru_mirim": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagoa_do_mato": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "moncao": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao_de_pedras": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "raposa": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao": {
+        "max_c": 29,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ribeiraozinho_do_maranhao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sucupira_do_riachao": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "timon": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 5,
+      "novelty": 5
+    },
+    "extra": {
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "forecast": {
+        "2027-01-02": [
+          {
+            "id": "bacabal",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "balsas",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barra_do_corda",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barreirinhas",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caxias",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "chapadinha",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "colinas",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cururupu",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "imperatriz",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pinheiro",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_ines",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_luis",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "turiacu",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "araioses",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "bacuri",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "bom_lugar",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cachoeira_grande",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fortaleza_dos_nogueiras",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "governador_luiz_rocha",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "governador_nunes_freire",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapecuru_mirim",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "lagoa_do_mato",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "moncao",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pocao_de_pedras",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "raposa",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "riachao",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "ribeiraozinho_do_maranhao",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sucupira_do_riachao",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "timon",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ],
+        "2027-01-03": [
+          {
+            "id": "bacabal",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "balsas",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barra_do_corda",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "barreirinhas",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caxias",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "chapadinha",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "colinas",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cururupu",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "imperatriz",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pinheiro",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_ines",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_luis",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "turiacu",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "araioses",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "bacuri",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "bom_lugar",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cachoeira_grande",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fortaleza_dos_nogueiras",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "governador_luiz_rocha",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "governador_nunes_freire",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapecuru_mirim",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "lagoa_do_mato",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "moncao",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pocao_de_pedras",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "raposa",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "riachao",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "ribeiraozinho_do_maranhao",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sucupira_do_riachao",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "timon",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ]
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "8730e1908cd8454018e3",
+    "dedupe_key": "3be3fc37456520412156791a90a3479483a7d2f15f9d2ed3739fb577825958a6",
+    "created_at": "2026-12-31T05:15:28.690873-03:00",
+    "expires_at": "2026-12-31T07:15:17-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "temperatura",
+    "location_ids": [
+      "fortaleza_dos_nogueiras",
+      "timon"
+    ],
+    "facts": {
+      "fortaleza_dos_nogueiras": {
+        "max_c": 29,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "timon": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 4,
+      "contrast": 5,
+      "shareability": 3,
+      "novelty": 3
+    },
+    "extra": {
+      "contrast": {
+        "spread": 9.0,
+        "threshold": 4,
+        "relevant": true,
+        "crosses_gust_threshold": false,
+        "low": {
+          "id": "fortaleza_dos_nogueiras",
+          "name": "Fortaleza dos Nogueiras",
+          "value": 29.0
+        },
+        "high": {
+          "id": "timon",
+          "name": "Timon",
+          "value": 38.0
+        },
+        "available_locations": 29
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "c16148bab3396bae21b8",
+    "dedupe_key": "fb00bd4f98b158950cc95d462597ea41464a0f26f32eea549bf1fae0a235cfa0",
+    "created_at": "2026-12-31T05:15:28.690873-03:00",
+    "expires_at": "2026-12-31T07:15:17-03:00",
+    "vetoes": [],
+    "status": "published",
+    "confidence": 75.0,
+    "language": "forecast",
+    "claimed_at": "2026-12-31T06:00:09-03:00",
+    "published_at": "2026-12-31T06:01:45-03:00",
+    "media_id": "18139266248306455",
+    "retencao": {
+      "versao": "gancho_factual_v2",
+      "gancho": "Em Fortaleza dos Nogueiras, máxima de 29 graus.",
+      "tema": "calor",
+      "cta": "Digite o nome da sua cidade aqui embaixo que eu te envio a previsão atualizada.",
+      "duracao_s": 32.7,
+      "capa_s": 0.55
+    }
+  },
+  {
+    "format": "amanha_no_estado",
+    "topic": "amanha",
+    "location_ids": [
+      "bacabal",
+      "balsas",
+      "barra_do_corda",
+      "barreirinhas",
+      "caxias",
+      "chapadinha",
+      "colinas",
+      "cururupu",
+      "imperatriz",
+      "pinheiro",
+      "santa_ines",
+      "sao_luis",
+      "turiacu",
+      "araioses",
+      "bacuri",
+      "bom_lugar",
+      "cachoeira_grande",
+      "fortaleza_dos_nogueiras",
+      "governador_luiz_rocha",
+      "governador_nunes_freire",
+      "itapecuru_mirim",
+      "lagoa_do_mato",
+      "moncao",
+      "pocao_de_pedras",
+      "raposa",
+      "riachao",
+      "ribeiraozinho_do_maranhao",
+      "sucupira_do_riachao",
+      "timon"
+    ],
+    "facts": {
+      "bacabal": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "balsas": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barra_do_corda": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barreirinhas": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caxias": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "chapadinha": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "colinas": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cururupu": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "imperatriz": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pinheiro": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_ines": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_luis": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "turiacu": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "araioses": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bacuri": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bom_lugar": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cachoeira_grande": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza_dos_nogueiras": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_luiz_rocha": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_nunes_freire": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapecuru_mirim": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagoa_do_mato": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "moncao": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao_de_pedras": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "raposa": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ribeiraozinho_do_maranhao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sucupira_do_riachao": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "timon": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 4,
+      "novelty": 3
+    },
+    "extra": {
+      "date": "2027-01-01"
+    },
+    "total": 18,
+    "classification": "reel",
+    "turno": "noite",
+    "character": "bia",
+    "hook_key": "4f29063fdc68c65301e0",
+    "dedupe_key": "601ec05edc2575157ef9909864c72e5ef564f269cbbb0bf8a98e3f5f92068525",
+    "created_at": "2026-12-31T05:15:28.690873-03:00",
+    "expires_at": "2026-12-31T07:15:17-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "janela_chuva",
+    "location_ids": [
+      "bacabal",
+      "barra_do_corda",
+      "barreirinhas",
+      "colinas",
+      "cururupu",
+      "imperatriz",
+      "pinheiro",
+      "santa_ines",
+      "sao_luis",
+      "turiacu",
+      "araioses",
+      "bacuri",
+      "cachoeira_grande",
+      "governador_luiz_rocha",
+      "governador_nunes_freire",
+      "itapecuru_mirim",
+      "lagoa_do_mato",
+      "moncao",
+      "pocao_de_pedras",
+      "raposa",
+      "ribeiraozinho_do_maranhao"
+    ],
+    "facts": {
+      "bacabal": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barra_do_corda": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barreirinhas": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "colinas": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cururupu": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "imperatriz": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pinheiro": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_ines": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_luis": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "turiacu": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "araioses": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bacuri": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cachoeira_grande": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_luiz_rocha": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_nunes_freire": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapecuru_mirim": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagoa_do_mato": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "moncao": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao_de_pedras": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "raposa": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ribeiraozinho_do_maranhao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 4,
+      "contrast": 0,
+      "shareability": 4,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "f58fb9c59e629debc98d",
+    "dedupe_key": "88e6f34c4bd790bb3eef9a8b9717c2eba760e5bb73494c9238c69cb40bd171d5",
+    "created_at": "2026-12-31T05:15:28.690873-03:00",
+    "expires_at": "2026-12-31T07:15:17-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "antes_de_sair",
+    "topic": "resumo",
+    "location_ids": [
+      "bacabal",
+      "balsas",
+      "barra_do_corda",
+      "barreirinhas",
+      "caxias",
+      "chapadinha",
+      "colinas",
+      "cururupu",
+      "imperatriz",
+      "pinheiro",
+      "santa_ines",
+      "sao_luis",
+      "turiacu",
+      "araioses",
+      "bacuri",
+      "bom_lugar",
+      "cachoeira_grande",
+      "fortaleza_dos_nogueiras",
+      "governador_luiz_rocha",
+      "governador_nunes_freire",
+      "itapecuru_mirim",
+      "lagoa_do_mato",
+      "moncao",
+      "pocao_de_pedras",
+      "raposa",
+      "riachao",
+      "ribeiraozinho_do_maranhao",
+      "sucupira_do_riachao",
+      "timon"
+    ],
+    "facts": {
+      "bacabal": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "balsas": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barra_do_corda": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "barreirinhas": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caxias": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "chapadinha": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "colinas": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cururupu": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "imperatriz": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pinheiro": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_ines": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_luis": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "turiacu": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "araioses": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bacuri": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "bom_lugar": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cachoeira_grande": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fortaleza_dos_nogueiras": {
+        "max_c": 29,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_luiz_rocha": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "governador_nunes_freire": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapecuru_mirim": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagoa_do_mato": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "moncao": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao_de_pedras": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "raposa": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao": {
+        "max_c": 29,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "ribeiraozinho_do_maranhao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sucupira_do_riachao": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "timon": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 3,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 3,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "5109b16a5cdaf00d17c5",
+    "dedupe_key": "f57d5728237fc3961f06d1ac86ed39d195e413283ce91021e9dc90260de838b7",
+    "created_at": "2026-12-31T05:15:28.690873-03:00",
+    "expires_at": "2026-12-31T07:15:17-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 75.0,

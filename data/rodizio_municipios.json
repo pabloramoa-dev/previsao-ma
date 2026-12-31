@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T18:01:11-03:00",
+ "atualizado_em": "2026-12-31T06:01:45-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -121,6 +121,18 @@
    "ultima": "2026-12-31",
    "vezes": 1
   },
+  "fortaleza_dos_nogueiras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "governador_luiz_rocha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "grajau": {
    "origem": "reel",
    "turno": "manha",
@@ -217,6 +229,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "pocao_de_pedras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "porto_franco": {
    "origem": "reel",
    "turno": "noite",
@@ -231,8 +249,14 @@
   },
   "raposa": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-29",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 2
+  },
+  "ribeiraozinho_do_maranhao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "santa_ines": {
@@ -295,11 +319,17 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "sucupira_do_riachao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "timon": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "turilandia": {
    "origem": "reel",
