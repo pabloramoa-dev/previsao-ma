@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2027-01-01T06:00:51-03:00",
+ "atualizado_em": "2027-01-01T18:01:27-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "agua_doce_do_maranhao": {
    "origem": "reel",
@@ -45,9 +45,9 @@
   },
   "barra_do_corda": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "barreirinhas": {
    "origem": "reel",
@@ -83,6 +83,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "capinzal_do_norte": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "carutapera": {
@@ -135,9 +141,9 @@
   },
   "colinas": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "cururupu": {
    "origem": "reel",
@@ -197,6 +203,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "lago_do_junco": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "lagoa_do_mato": {
@@ -297,14 +309,20 @@
   },
   "raposa": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-31",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "ribeiraozinho_do_maranhao": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-31",
+   "vezes": 1
+  },
+  "sambaiba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "santa_ines": {
