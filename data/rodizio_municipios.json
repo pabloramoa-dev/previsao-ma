@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:01:14-03:00",
+ "atualizado_em": "2027-01-01T06:00:51-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -31,6 +31,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "bacuri": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "balsas": {
    "origem": "reel",
    "turno": "noite",
@@ -45,9 +51,9 @@
   },
   "barreirinhas": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "bequimao": {
    "origem": "reel",
@@ -101,6 +107,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "centro_do_guilherme": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "centro_novo_do_maranhao": {
@@ -205,6 +217,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "magalhaes_de_almeida": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "maracacume": {
    "origem": "reel",
    "turno": "manha",
@@ -255,9 +273,9 @@
   },
   "pinheiro": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "pocao_de_pedras": {
    "origem": "reel",
@@ -291,9 +309,9 @@
   },
   "santa_ines": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "santa_quiteria_do_maranhao": {
    "origem": "reel",
@@ -327,9 +345,9 @@
   },
   "sao_jose_de_ribamar": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-30",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "sao_jose_dos_basilios": {
    "origem": "reel",
