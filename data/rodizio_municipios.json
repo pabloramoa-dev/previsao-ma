@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:01:27-03:00",
+ "atualizado_em": "2027-01-02T06:01:02-03:00",
  "municipios": {
   "acailandia": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "alto_parnaiba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "arari": {
@@ -99,9 +105,9 @@
   },
   "caxias": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-29",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "cedral": {
    "origem": "reel",
@@ -195,8 +201,14 @@
   },
   "imperatriz": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-29",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 2
+  },
+  "itaipava_do_grajau": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "junco_do_maranhao": {
@@ -259,6 +271,12 @@
    "ultima": "2027-01-01",
    "vezes": 1
   },
+  "paraibano": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "passagem_franca": {
    "origem": "reel",
    "turno": "noite",
@@ -274,8 +292,8 @@
   "pedreiras": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "penalva": {
    "origem": "reel",
@@ -375,9 +393,9 @@
   },
   "sao_luis": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-31",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 4
   },
   "sao_roberto": {
    "origem": "reel",
